@@ -9,7 +9,8 @@
 <title>Naveen Kumar Paswan — From Textile to Product Design</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' rx='12' fill='%23050505'/%3E%3Cpath fill='white' d='M7 47V13h8l13 20V13h8v13l10-13h10L42 29l14 18H46L36 33v14h-8L15 27v20z'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="portfolio.css">
-<link rel="stylesheet" href="projects.css?v=aura2"></head>
+<link rel="stylesheet" href="projects.css?v=aura2">
+<link rel="stylesheet" href="resume/cv.css"></head>
 <body>
 <svg class="defs" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
   <symbol id="nk" viewBox="0 0 64 37"><g fill="currentColor" transform="translate(6.2 1) skewX(-10)">
@@ -214,7 +215,7 @@
      <p>I’m currently pursuing my PhD in Design at IIT Jodhpur. My thesis is titled “Spatial interfaces for situated Human-AI coordination”.</p>
     </details>
    </div>
-   <button class="pill" data-resume>View résumé</button>
+   <div class="cv-actions" id="cv"><button class="pill" data-resume>View résumé</button><a class="pill cv-download" href="resume/Naveen_Kumar_Paswan_CV.pdf" download="Naveen_Kumar_Paswan_CV.pdf" aria-label="Download CV (PDF)">Download CV <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
   </div>
  </div>
 </section>
@@ -907,27 +908,53 @@
 
 <dialog id="resume" aria-labelledby="cv-title">
   <div class="panel-inner">
-    <div class="panel-top"><span>Résumé</span><button class="x" aria-label="Close résumé"><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+    <div class="panel-top"><span>Résumé</span><a class="pill cv-download" href="resume/Naveen_Kumar_Paswan_CV.pdf" download="Naveen_Kumar_Paswan_CV.pdf" aria-label="Download CV (PDF)">Download CV <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a><button class="x" aria-label="Close résumé"><svg aria-hidden="true"><use href="#close"/></svg></button></div>
     <article class="cv">
-      <h2 id="cv-title">Naveen Kumar Paswan<span class="stop">.</span></h2>
-      <p class="detail-tags">Multidisciplinary designer · Delhi, India</p>
-      <a class="cv-email" href="mailto:nkpaswan29111997@gmail.com">nkpaswan29111997@gmail.com</a>
-      <h3>Education</h3>
-      <dl>
-        <div><dt>PhD in Design</dt><dd>IIT Jodhpur · Accessibility &amp; Interaction Design Lab</dd><dd>2026 – Present</dd></div>
-        <div><dt>M.Des in Product Design</dt><dd>Delhi Technological University</dd><dd>2024 – 2026 (expected)</dd></div>
-        <div><dt>B.Des in Textile Design</dt><dd>NIFT Gandhinagar</dd><dd>2019 – 2023</dd></div>
-      </dl>
-      <h3>Experience</h3>
-      <dl>
-        <div><dt>Teaching Assistant</dt><dd>Department of Design, Delhi Technological University</dd><dd>2024 – 2026</dd></div>
-        <div><dt>Visual Design Intern</dt><dd>Mashaal Fashion</dd><dd>Jun – Jul 2025</dd></div>
-        <div><dt>Menswear Design, Graduation Project</dt><dd>Lifestyle, Landmark</dd><dd>Jan – May 2023</dd></div>
-        <div><dt>Summer Intern</dt><dd>Tulio Design, Gurugram</dd><dd>Jun – Jul 2022</dd></div>
-      </dl>
-      <h3>Skills &amp; tools</h3>
-      <p>UX research, interaction design, accessibility, brand identity, print development, fieldwork and design education.</p>
-      <p>Figma, Miro, Illustrator, Photoshop, Blender, Fusion 360 and Procreate.</p>
+      <div class="cv-pages">
+        <div class="cv-paper"><img src="resume/page-1.png" width="1698" height="2400" fetchpriority="low" alt=""><a href="mailto:nkpaswan29111997@gmail.com" aria-label="nkpaswan29111997@gmail.com" style="left:27.2962%;top:11.1329%;width:22.2449%;height:1.4918%"></a><a href="tel:+919958918632" aria-label="+91-9958918632" style="left:51.4818%;top:11.1329%;width:11.5812%;height:1.4918%"></a><a href="https://linkedin.com/in/naveen-kumar-25b9981b3" target="_blank" rel="noopener noreferrer" aria-label="linkedin.com/in/naveen-kumar-25b9981b3" style="left:23.7284%;top:12.7007%;width:29.4506%;height:1.4918%"></a><a href="https://behance.net/naveenkumar145" target="_blank" rel="noopener noreferrer" aria-label="behance.net/naveenkumar145" style="left:55.1418%;top:12.7007%;width:21.0938%;height:1.4918%"></a></div>
+        <div class="cv-paper"><img src="resume/page-2.png" width="1698" height="2400" fetchpriority="low" alt=""></div>
+        <div class="cv-paper"><img src="resume/page-3.png" width="1698" height="2400" fetchpriority="low" alt=""></div>
+      </div>
+      <div class="cv-copy">
+          <header><h2 id="cv-title">NAVEEN KUMAR PASWAN</h2><p>HCI &amp; UX Researcher | Interaction Designer | Design Educator</p><p class="cv-contact"><a class="cv-mobile-link" href="mailto:nkpaswan29111997@gmail.com">nkpaswan29111997@gmail.com</a><span class="cv-plain">nkpaswan29111997@gmail.com</span><span class="cv-sep"> · </span><a class="cv-mobile-link" href="tel:+919958918632">+91-9958918632</a><span class="cv-plain">+91-9958918632</span><span class="cv-sep"> · </span>Delhi, India<br><a class="cv-mobile-link" href="https://linkedin.com/in/naveen-kumar-25b9981b3" target="_blank" rel="noopener noreferrer">linkedin.com/in/naveen-kumar-25b9981b3</a><span class="cv-plain">linkedin.com/in/naveen-kumar-25b9981b3</span><span class="cv-sep"> · </span><a class="cv-mobile-link" href="https://behance.net/naveenkumar145" target="_blank" rel="noopener noreferrer">behance.net/naveenkumar145</a><span class="cv-plain">behance.net/naveenkumar145</span></p></header>
+          <h3>SUMMARY</h3>
+          <p>I'm a design researcher interested in how people in India, particularly multilingual and underserved users, actually get things done on their phones, and where the interface gets in the way. My work sits across HCI, accessibility and AI-driven interaction.</p>
+          <p>I do the research myself (surveys, interviews, field visits, literature reviews) and then carry the findings into interaction and visual design. I started in textile design at NIFT Gandhinagar, where I documented an endangered Kutch embroidery craft in the field. My M.Des thesis at DTU, AURA, looks at intent-driven, accessible interaction on Android. I began my Ph.D. in Design at IIT Jodhpur's Accessibility &amp; Interaction Design Lab in August 2026.</p>
+          <p>I'm open to research, UX research and design-faculty roles where method, inclusive design and teaching all count.</p>
+          <h3>RESEARCH INTERESTS</h3>
+          <p>Human-Computer Interaction · Accessibility and inclusive design · AI-mediated, intent-driven interaction · Behaviour-driven adaptive interfaces · Multilingual and cross-cultural interaction in India · Design for underserved users · Craft and cultural documentation</p>
+          <h3>EDUCATION</h3>
+          <div class="cv-role"><strong>Ph.D., Design: Indian Institute of Technology (IIT) Jodhpur</strong><span>Aug 2026 – present</span></div><em>HCI and accessibility  ·  Accessibility &amp; Interaction Design Lab</em>
+          <div class="cv-role"><strong>M.Des, Product Design: Delhi Technological University (DTU), Delhi</strong><span>2024 – 2026 (expected)</span></div><em>CGPA 7.0/10</em>
+          <ul><li>Thesis: "AURA: Intent-Driven, Accessible Interaction Layer for Android" (HCI and accessibility).</li></ul>
+          <div class="cv-role"><strong>B.Des, Textile Design: National Institute of Fashion Technology (NIFT), Gandhinagar</strong><span>2019 – 2023</span></div><em>CGPA 7.0/10</em>
+          <h3>TEACHING EXPERIENCE</h3>
+          <div class="cv-role"><strong>Teaching Assistant, Department of Design, DTU</strong><span>2024 – 2026</span></div><em>Delhi, India</em>
+          <ul><li>Help run studio sessions and coursework for M.Des and B.Des students, covering design fundamentals, user research and interaction/UX modules.</li><li>Mentor students on research methods, design process and getting a project across the line. I also lead critiques and feedback sessions.</li><li>Support faculty with course material, project evaluation and studio supervision.</li></ul>
+          <h3>RESEARCH &amp; DESIGN PROJECTS</h3>
+          <div class="cv-role"><strong>AURA: Intent-Driven, Accessible Interaction Layer for Android</strong><span>2025 – 2026</span></div><em>M.Des thesis, DTU  ·  Lead UX Researcher and Interaction Designer  ·  Figma, Miro</em>
+          <ul><li>Designed an Android prototype that turns a request in Hindi, English or Hinglish into a plan across apps. People can edit the plan before sending a message, booking a table or making a payment.</li><li>Surveyed 47 people across five Indian cities and conducted 15 contextual interviews. Observed how participants switched between apps while planning an evening out.</li><li>Found that 67% of respondents abandoned a multi-step task at least once a week. Designed a way to retry a failed booking without losing the other parts of the plan.</li><li>Designed a Hindi refill flow with one decision per screen and a receipt that distinguishes a request from a confirmed order. Checked 28 colour pairs, 459 tap areas and navigation across 111 frames in Figma.</li></ul>
+          <div class="cv-role"><strong>Bloom  ·  Dating Application for Urban India</strong><span>M.Des project</span></div><em>Product Designer  ·  Research synthesis, interaction design and Figma</em>
+          <ul><li>Synthesised 32 survey responses, 12 interviews and eight observed sessions to understand how people decide whether to start a conversation on a dating app.</li><li>Separated browsing from call requests after a review with 15 designers and potential users. Added voice prompts with transcripts and let each person choose which photos to share.</li></ul>
+          <div class="cv-role"><strong>MediKram  ·  Prescription Reminders on WhatsApp</strong><span>IIT Jodhpur</span></div><em>Team of four  ·  UX research and interaction design</em>
+          <ul><li>Conducted fieldwork with three teammates at AIIMS Jodhpur, a primary health centre and local pharmacies to understand how patients interpret prescription instructions at home.</li><li>Co-designed a prototype linking pharmacists, patients, doctors and caregivers. Paired reminders with photos of medicine packs so patients could match each instruction to the right pack.</li></ul>
+          <div class="cv-role"><strong>FurniHub  ·  Hiring a Furniture Designer</strong><span>Team project</span></div><em>Team of eight  ·  UX research and interaction design</em>
+          <ul><li>Our team grouped 160 field notes into 13 themes. I helped trace how design decisions got lost between chat messages, paper records and digital bills.</li><li>Prototyped how a shop owner hires a designer and approves changes. Switching from teak to walnut shows the extra cost, revised instalment and two-day delay before the owner agrees.</li></ul>
+          <h3>PUBLICATIONS &amp; RESEARCH OUTPUT</h3>
+          <ul><li>Paswan, N. Craft Documentation: Soof Embroidery of Kutch. NIFT Gandhinagar. Fieldwork on an endangered Gujarati textile craft, drawing on artisan interviews, visual documentation, and analysis of motif systems and regional cultural context. It forms part of the institute's record of Indian craft traditions.</li><li>Paswan, N. AURA: Intent-Driven, Accessible Interaction for Android. M.Des thesis, Delhi Technological University, 2026 (in progress).</li></ul>
+          <h3>PROFESSIONAL EXPERIENCE</h3>
+          <div class="cv-role"><strong>Visual Designer Intern, Mashaal Fashion LLP (Remote)</strong><span>Jun – Jul 2025</span></div><ul><li>Redesigned website banners and product showcases, and made social-media graphics and templates that followed the brand guidelines.</li></ul>
+          <div class="cv-role"><strong>Graduation Project, Menswear Design: Lifestyle, Landmark</strong><span>Jan – May 2023</span></div><ul><li>Led design across menswear categories, bringing together trend research, user preferences and material feasibility. Digital prototyping made the process roughly 31% more efficient.</li></ul>
+          <div class="cv-role"><strong>Summer Intern, Tulio Design, Gurugram</strong><span>Jun – Jul 2022</span></div><ul><li>Did market research and produced graphic assets for apparel and home-furnishing lines, working with other teams to keep production on track.</li></ul>
+          <h3>CERTIFICATIONS</h3>
+          <ul><li>Google UX Design Professional Certificate (Google, via Coursera)</li><li>User Experience (UX) Design (IBM, via Coursera)</li><li>Graphic Design Specialization (California Institute of the Arts, via Coursera)</li></ul>
+          <h3>RESEARCH METHODS &amp; SKILLS</h3>
+          <p><strong>Research:</strong> survey design, semi-structured interviews, usability testing, affinity and thematic analysis, competitive analysis, personas, journey mapping, HCI literature review, mixed methods.</p>
+          <p><strong>Design:</strong> interaction design, information architecture, wireframing, prototyping, design systems, visual hierarchy, brand identity, accessible and inclusive design.</p>
+          <p><strong>Tools:</strong> Figma, Miro, Adobe Photoshop, Adobe Illustrator, Blender, Fusion 360, Procreate, Canva.</p>
+          <p><strong>Teaching &amp; communication:</strong> design pedagogy, mentoring, critique, communicating research, working across teams.</p>
+          <p><strong>Languages:</strong> English, Hindi.</p>
+      </div>
       <div class="panel-end"><button class="back">Close résumé</button><button class="pill print">Print résumé <svg aria-hidden="true"><use href="#printer"/></svg></button></div>
     </article>
   </div>
