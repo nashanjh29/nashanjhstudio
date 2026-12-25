@@ -118,6 +118,11 @@ dialog.ns{scroll-padding-top:clamp(4.55rem,6.25vw,6.5rem)}
 .au-choices button:hover{color:var(--iris)}
 .au-choices button[aria-pressed=true]{color:var(--base);background:var(--iris)}
 .au-choices button[aria-pressed=true] span{color:inherit}
+.au-parts{display:flex;gap:.35rem .85rem;flex-wrap:wrap;margin:0 0 1.3rem}
+.au-parts button{min-height:44px;padding:.5rem .25rem;border-bottom:2px solid transparent;font-size:clamp(1rem,1.25vw,1.38rem);letter-spacing:-.02em}
+.au-parts button[aria-pressed=true]{border-color:currentColor;color:var(--iris)}
+.au-parts button:hover{color:var(--iris)}
+.au-note h4:lang(hi){font-family:system-ui,sans-serif;letter-spacing:normal;line-height:1.4}
 .au-scene{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr);gap:6%;align-items:center}
 .au-note .b-index{margin-bottom:1.2em}
 .au-note .b-major span{font-size:.75em}

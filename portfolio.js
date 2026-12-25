@@ -804,6 +804,13 @@ function setupFilm(box,reader,isCover){
    nav.scrollIntoView({block:'start',behavior:visibleMotion()});
   }
  });
+ // Keep each chapter's selected step when moving between stories.
+ $$('[data-flow]',au).forEach(flow=>{
+  select('#'+flow.id+' [data-part]',btn=>{
+   const active=btn.getAttribute('aria-controls');
+   $$('.au-scene',flow).forEach(scene=>scene.hidden=scene.id!==active);
+  });
+ });
  select('[data-system]',btn=>{
   $$('[data-board]',au).forEach(board=>board.hidden=board.dataset.board!==btn.dataset.system);
  });

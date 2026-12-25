@@ -19,7 +19,7 @@ To publish an update from ChatGPT, attach any new material and ask for the edits
 
 The same player moves between Selected Work and the case study, so the film keeps its place. It starts muted when the cover first comes into view and loops unless paused. With reduced motion enabled, use the play button to start it.
 
-For AURA, keep the walkthrough, poster, original 30-page PDF and screen captures in `aura/`. The eight chapter buttons seek to the times on their matching `data-cue` attributes. When changing the video, also update its duration, chapter markers and links in `index.html`.
+For AURA, keep the version 1.1 walkthrough, poster, original 36-page PDF and screen captures in `aura/`. The intro and seven chapters share one player. Update `data-cue` times, timeline marks, duration and asset version strings together when replacing the film. When changing the video, also update its duration, chapter markers and links in `index.html`.
 
 To replace the FurniHub film, update `furnihub/walkthrough.mp4` and its poster `furnihub/walkthrough.jpg`. For a different duration, update the seek range and time label in the FurniHub entry in `index.html`.
 
