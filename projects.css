@@ -103,6 +103,17 @@ dialog.ns{scroll-padding-top:clamp(4.55rem,6.25vw,6.5rem)}
 .au-film .b-screen{background:#eeeafa}
 .au-film:is(:fullscreen,.theatre){--line:#676174;--player-color:#c8b5ff}
 .au-film .mk-line i{width:7px;height:7px}
+/* WebViews without aspect-ratio must size the film from its intrinsic ratio. */
+@supports not (aspect-ratio:4/3){
+ .au-film video{display:block;width:100%;height:auto;object-fit:contain}
+ #au-case .shell{margin-left:auto;margin-right:auto}
+ #au-case .au-choices button span{margin-right:.65em}
+ #au-case .au-parts button{margin-right:.8em}
+ .au .b-major{margin-right:.8em}
+ .au .b-major span{margin:0 .32em}
+ .au-film .b-time-track{margin:0 .6em}
+ #au-case .au-scene .au-note{margin-bottom:1rem}
+}
 #au-case .stop{color:var(--iris)}
 #au-case .b-numbers strong{font-size:clamp(3.6rem,6vw,7rem)}
 .au-iteration .b-small,#au-flows>.b-small{margin-top:1.5rem}
