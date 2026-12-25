@@ -69,7 +69,10 @@ dialog.ns{scroll-padding-top:clamp(4.55rem,6.25vw,6.5rem)}
 .fh-bill dl div{display:flex;gap:.5rem;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding:.65rem 0;letter-spacing:-.02em;font-size:clamp(1rem,1.3vw,1.52rem)}
 .fh-bill #fh-mid{color:var(--iris)}
 .fh-credits p:not(.b-index){max-width:58ch;margin-top:1.2em}
-.fh-play{width:100%;height:auto;display:block;background:#191917;max-height:75svh}
+.fh-film video{display:block;width:100%;height:100%;object-fit:contain}
+.fh-film .b-screen{background:#f5f3ed}
+.fh-film:is(:fullscreen,.theatre){--player-color:#89b6ff;--line:#676d80}
+#fh-case:has(.theatre){overflow:hidden}
 @keyframes au-fill{0%,12%{transform:scaleX(0)}85%,100%{transform:scaleX(1)}}
 @keyframes au-dot{0%,12%{left:0}85%,100%{left:100%}}
 @keyframes fh-tilt{0%,75%,100%{transform:rotate(-5deg)}82%{transform:rotate(1deg)}90%{transform:rotate(-7deg)}}

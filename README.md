@@ -15,10 +15,12 @@ The intended repository is `nashanjh29/nashanjhstudio`. Use Settings → Pages �
 
 To update the portfolio through ChatGPT, specify the repository, attach the new material and ask for the changes to be published. The live page updates when the changes reach the publishing branch. Review the deployment in the repository’s Actions tab.
 
-## Adding the FurniHub film
+## FurniHub walkthrough
 
-Place the film at `furnihub/walkthrough.mp4` and set `const furniHubVideo='furnihub/walkthrough.mp4';` in `portfolio.js`. Keep the cover image as the poster. The case study and the gallery share playback with mute, inline playback, loop and native controls. For the separate offline HTML edition, regenerate the file with the new asset embedded.
+The same player moves between Selected Work and the case study, so the film keeps its place. It starts muted when the cover first comes into view and loops unless paused. With reduced motion enabled, use the play button to start it.
+
+To replace the film, update `furnihub/walkthrough.mp4` and its poster `furnihub/walkthrough.jpg`. For a different duration, update the seek range and time label in the FurniHub entry in `index.html`.
 
 ## Review
 
-Check that both existing video covers play, each MediKram chapter opens, the AURA scenario switch works and FurniHub’s quote changes from ₹90,270 to ₹93,270 when walnut is selected. Test a phone width as well as desktop. The simulations do not send messages or process payments.
+Check that the Bloom, MediKram and FurniHub covers play, each MediKram chapter opens, the AURA scenario switch works and FurniHub’s quote changes from ₹90,270 to ₹93,270 when walnut is selected. Test a phone width as well as desktop. The simulations do not send messages or process payments.

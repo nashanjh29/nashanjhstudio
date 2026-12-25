@@ -541,38 +541,15 @@ $('.copy').addEventListener('click',async()=>{
  pan.onlostpointercapture=()=>{grab=null;pan.classList.remove('drag')};
 })();
 
-/* MediKram. The cover is one player shared between Work and the reader. */
-(()=>{
- const reader=$('#mk-case'), home=$('#mk-home'), hero=$('#mk-hero'), cover=$('.mk-film',home);
- const fill=$('.b-progress',reader), panels=$$('.mk-pick button',reader);
- let opener=$('#mk-open');
- function go(id,instant=false){
-  const target=$('#'+id), behavior=motionOff()||instant?'instant':'smooth';
-  if(id==='mk-head')reader.scrollTo({top:0,behavior});
-  else target.scrollIntoView({block:'start',behavior});
-  target.focus({preventScroll:true});
- }
- function progress(){fill.style.transform='scaleX('+Math.min(1,Math.max(0,reader.scrollTop/Math.max(1,reader.scrollHeight-reader.clientHeight)))+')'}
- reader.addEventListener('scroll',progress,{passive:true});
- window.addEventListener('resize',progress);
- $$('[data-mk-jump]',reader).forEach(button=>button.addEventListener('click',()=>go(button.dataset.mkJump)));
- $('#mk-save').addEventListener('click',()=>$('.b-pdf',reader).click());
- panels.forEach(option=>option.addEventListener('click',()=>{
-  panels.forEach(toggle=>{
-   const active=option===toggle;
-   toggle.setAttribute('aria-pressed',String(active));
-   $('#'+toggle.getAttribute('aria-controls')).hidden=!active;
-  });
-  progress();
- }));
- const clock=sec=>Math.floor(sec/60)+':'+String(Math.floor(sec%60)).padStart(2,'0');
- const movies=$$('.mk-film').map(box=>{
+/* Shared controls for the MediKram and FurniHub films. */
+function setupFilm(box,reader,isCover){
+  const clock=sec=>Math.floor(sec/60)+':'+String(Math.floor(sec%60)).padStart(2,'0');
   const video=$('video',box), stage=$('.b-hit',box), controls=$('.b-controls',box);
   const toggle=$('.b-toggle',box), expand=$('.b-expand',box), track=$('.b-time-track',box);
   const seek=$('input',track), text=$('.b-clock span',box), msg=$('.b-error',box);
-  const isCover=box===cover, name=box.dataset.label, duration=Number(seek.max);
+  const name=box.dataset.label, duration=Number(seek.max);
   const cues=isCover?[]:$$('[data-cue]',box.closest('.mk-chapter'));
-  let ready=isCover, stopped=false, requested=false, pending=false, blocked=false, index=-1;
+  let ready=isCover&&!video.hasAttribute('data-src'), stopped=false, requested=false, pending=false, blocked=false, index=-1;
   const enabled=()=>ready&&(isCover||reader.open)&&!stopped&&(!motionOff()||requested);
   const allowed=()=>enabled()&&!document.hidden;
   function update(){
@@ -658,7 +635,7 @@ $('.copy').addEventListener('click',async()=>{
    const big=document.fullscreenElement===box||box.classList.contains('theatre');
    expand.title=(big?'Exit expanded ':'Expand ')+name;
    expand.setAttribute('aria-label',expand.title);
-   document.body.classList.toggle('mk-full',!!$('.mk-film.theatre'));
+   document.body.classList.toggle('mk-full',!!$('.mk-film.theatre,.fh-film.theatre'));
   }
   function theatre(){
    box.classList.toggle('theatre');
@@ -682,7 +659,33 @@ $('.copy').addEventListener('click',async()=>{
    },
    preference:()=>{if(motionOff())requested=false;sync()},
    retry:e=>{if(blocked&&!box.contains(e.target))sync()}};
- });
+}
+
+/* MediKram. The cover is one player shared between Work and the reader. */
+(()=>{
+ const reader=$('#mk-case'), home=$('#mk-home'), hero=$('#mk-hero'), cover=$('.mk-film',home);
+ const fill=$('.b-progress',reader), panels=$$('.mk-pick button',reader);
+ let opener=$('#mk-open');
+ function go(id,instant=false){
+  const target=$('#'+id), behavior=motionOff()||instant?'instant':'smooth';
+  if(id==='mk-head')reader.scrollTo({top:0,behavior});
+  else target.scrollIntoView({block:'start',behavior});
+  target.focus({preventScroll:true});
+ }
+ function progress(){fill.style.transform='scaleX('+Math.min(1,Math.max(0,reader.scrollTop/Math.max(1,reader.scrollHeight-reader.clientHeight)))+')'}
+ reader.addEventListener('scroll',progress,{passive:true});
+ window.addEventListener('resize',progress);
+ $$('[data-mk-jump]',reader).forEach(button=>button.addEventListener('click',()=>go(button.dataset.mkJump)));
+ $('#mk-save').addEventListener('click',()=>$('.b-pdf',reader).click());
+ panels.forEach(option=>option.addEventListener('click',()=>{
+  panels.forEach(toggle=>{
+   const active=option===toggle;
+   toggle.setAttribute('aria-pressed',String(active));
+   $('#'+toggle.getAttribute('aria-controls')).hidden=!active;
+  });
+  progress();
+ }));
+ const movies=$$('.mk-film').map(box=>setupFilm(box,reader,box===cover));
  // Start each complete role film at its first appearance, then keep it looping.
  const observer='IntersectionObserver' in window?new IntersectionObserver(entries=>{
   entries.forEach(({target,isIntersecting})=>{
@@ -728,28 +731,41 @@ $('.copy').addEventListener('click',async()=>{
 (()=>{
  const au=$('#au-case'), fh=$('#fh-case');
  const visibleMotion=()=>motionOff()?'instant':'smooth';
- // Set to a relative MP4 path when the original FurniHub walkthrough is supplied.
- const furniHubVideo='';
  const slot=$('.fh-slot'), hero=$('#fh-hero'), sheet=$('.fh-sheet');
- let movie=null,paused=false;
+ const film=setupFilm($('.fh-film'),fh,true);
+ const video=$('video',film.box);
+ // Start on first view, then move the same player without resetting the timeline.
+ let observer;
+ if('IntersectionObserver' in window){
+  observer=new IntersectionObserver(entries=>{
+   if(entries.some(e=>e.isIntersecting)){observer.disconnect();film.start()}
+  },{threshold:.05});
+  observer.observe(slot);
+ }else film.start();
  function mountFilm(target){
-  if(!movie)return;
+  if(video.error)return;
   sheet.hidden=target===hero;
-  if(target.moveBefore)target.moveBefore(movie,null);
-  else target.append(movie);
-  if(!motionOff()&&!paused)movie.play().catch(()=>{});
+  if(target.moveBefore)target.moveBefore(film.box,null);
+  else target.append(film.box);
+  film.start();
  }
- if(furniHubVideo){
-  movie=document.createElement('video');
-  movie.className='fh-play';movie.defaultMuted=movie.muted=true;
-  movie.loop=true;movie.playsInline=true;movie.controls=true;movie.autoplay=!motionOff();
-  movie.setAttribute('aria-label','FurniHub walkthrough');
-  movie.poster=$('img',slot).src;movie.src=furniHubVideo;
-  movie.addEventListener('pause',()=>{paused=movie.paused&&!document.hidden});
-  movie.addEventListener('play',()=>{paused=false});
-  movie.addEventListener('error',()=>{movie.remove();movie=null;$('.fh-art').hidden=sheet.hidden=false});
-  $('.fh-art').hidden=true;slot.append(movie);
- }
+ video.addEventListener('error',()=>{
+  observer?.disconnect();
+  slot.hidden=film.box.hidden=true;
+  $('.fh-art').hidden=sheet.hidden=false;
+ });
+ fh.addEventListener('cancel',e=>{
+  if(film.box.classList.contains('theatre')){e.preventDefault();$('.b-expand',film.box).click()}
+ });
+ document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&!fh.open&&film.box.classList.contains('theatre'))$('.b-expand',film.box).click();
+ });
+ document.addEventListener('visibilitychange',film.sync);
+ window.addEventListener('pageshow',film.sync);
+ window.addEventListener('focus',film.sync);
+ reduced.addEventListener('change',film.preference);
+ new MutationObserver(film.preference).observe(html,{attributes:true,attributeFilter:['data-reduce']});
+ ['click','keydown'].forEach(evt=>document.addEventListener(evt,film.retry,true));
  for(const id of ['au','fh']){
   const dialog=$('#'+id+'-case'), title=$('#'+id+'-head'), meter=$('.b-progress',dialog);
   let origin;

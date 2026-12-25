@@ -9,7 +9,7 @@
 <title>Naveen Kumar Paswan — From Textile to Product Design</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' rx='12' fill='%23050505'/%3E%3Cpath fill='white' d='M7 47V13h8l13 20V13h8v13l10-13h10L42 29l14 18H46L36 33v14h-8L15 27v20z'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="portfolio.css">
-<link rel="stylesheet" href="projects.css"></head>
+<link rel="stylesheet" href="projects.css?v=fh1"></head>
 <body>
 <svg class="defs" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
   <symbol id="nk" viewBox="0 0 64 37"><g fill="currentColor" transform="translate(6.2 1) skewX(-10)">
@@ -147,7 +147,7 @@
         <span class="au-track" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
       </button>
     </article>
-    <article class="bloom-entry ns fh" data-project="furnihub" aria-labelledby="fh-title">
+    <article id="furnihub" class="bloom-entry ns fh" data-project="furnihub" aria-labelledby="fh-title">
       <div class="bloom-copy">
         <p class="b-kicker"><svg aria-hidden="true"><use href="#spark"/></svg> UX research · Interaction design</p>
         <h3 id="fh-title">FurniHub<span class="stop">.</span></h3>
@@ -155,12 +155,24 @@
         <p class="b-body">A furniture shop owner hires a designer for three sofas and two dining sets. Follow the decisions from a spoken brief to the final invoice.</p>
         <div class="b-actions"><button class="b-major" data-story="fh" aria-haspopup="dialog" aria-controls="fh-case">View case study <span aria-hidden="true">↗</span></button><a class="b-text" href="https://www.figma.com/proto/6J2MY9LTZmMHRarOh1Z5Fw/Furniture-2.0?page-id=0-1&amp;node-id=6-6&amp;starting-point-node-id=6%3A6&amp;scaling=scale-down&amp;content-scaling=fixed" target="_blank" rel="noopener noreferrer">Try prototype <span aria-hidden="true">↗</span></a></div>
       </div>
-      <div class="b-work-slot fh-slot">
-       <button class="ns-art fh-art" data-story="fh" aria-controls="fh-case" aria-label="Open the FurniHub case study" aria-haspopup="dialog">
+      <div class="b-work-slot fh-slot"><figure class="b-movie fh-film" aria-label="FurniHub walkthrough" data-label="FurniHub walkthrough">
+        <div class="b-screen">
+          <video id="fh-walkthrough" autoplay muted loop playsinline webkit-playsinline preload="metadata" width="1280" height="960" poster="furnihub/walkthrough.jpg" data-src="furnihub/walkthrough.mp4" aria-label="FurniHub walkthrough, silent" aria-describedby="fh-walkthrough-desc" controls></video>
+          <div class="b-hit" hidden aria-hidden="true"><span class="b-start" aria-hidden="true"><svg viewBox="0 0 32 32"><path fill="currentColor" d="M9 5 27 16 9 27Z"/></svg></span></div>
+        </div>
+        <figcaption class="b-controls" hidden>
+          <button class="b-toggle" type="button" aria-label="Play FurniHub walkthrough" aria-controls="fh-walkthrough"><svg viewBox="0 0 28 28" aria-hidden="true"><path class="b-play" fill="currentColor" d="M8 4 24 14 8 24Z"/><path class="b-pause" stroke="currentColor" stroke-width="4" d="M9 5v18M19 5v18"/></svg></button>
+          <div class="b-time-track"><div class="mk-line" aria-hidden="true"></div><input type="range" min="0" max="194.6" step=".05" value="0" aria-label="Seek through FurniHub walkthrough" aria-controls="fh-walkthrough"></div>
+          <span class="b-clock"><span>0:00</span> / 3:15</span>
+          <button class="b-expand" aria-label="Expand FurniHub walkthrough" title="Expand FurniHub walkthrough"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></button>
+        </figcaption>
+        <p class="sr" id="fh-walkthrough-desc">Anil hires a designer for his furniture shop, reviews a quote, approves a change of timber and checks the final invoice.</p>
+        <p class="b-error" hidden>This browser couldn’t play the film. <a class="b-text" download="FurniHub_Walkthrough.mp4">Save video</a></p>
+      </figure></div>
+      <button hidden class="b-work-slot ns-art fh-art" data-story="fh" aria-controls="fh-case" aria-label="Open the FurniHub case study" aria-haspopup="dialog">
         <img src="furnihub/cover.jpg" alt="FurniHub’s home screen against a mustard sofa" loading="lazy" width="687" height="714">
         <span class="fh-tag" aria-hidden="true"><b>Teak → Walnut</b> +₹3,000</span>
-       </button>
-      </div>
+      </button>
     </article>
   </div>
 </section>
@@ -813,7 +825,7 @@
     </article>
   </div>
 </dialog>
-<script src="portfolio.js"></script>
+<script src="portfolio.js?v=fh1"></script>
 <!--
 Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
 
