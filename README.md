@@ -4,7 +4,7 @@ Naveen Kumar Paswan’s design portfolio. Open `index.html` after extracting the
 
 ## GitHub Pages
 
-The intended repository is `nashanjh29/nashanjhstudio`. Use Settings → Pages → Deploy from a branch → `main` → `/ (root)`. Keep the empty `.nojekyll` file and the relative paths. With Pages enabled, GitHub publishes every push to `main`. The project address is https://nashanjh29.github.io/nashanjhstudio/ once deployment succeeds.
+GitHub Pages publishes [nashanjhstudio.in](https://nashanjhstudio.in/) from the root of the `main` branch in `nashanjh29/nashanjhstudio`. Keep the root `CNAME` file set to `nashanjhstudio.in`, leave `.nojekyll` empty and use relative asset paths. The `www` alias points to `nashanjh29.github.io`. Routine portfolio updates need no DNS changes.
 
 ## Editing
 
@@ -13,7 +13,7 @@ The intended repository is `nashanjh29/nashanjhstudio`. Use Settings → Pages �
 - `portfolio.js` contains the interactive knot, accessibility settings, controls and project interactions.
 - `bloom/`, `medikram/`, `aura/` and `furnihub/` hold the public project artwork, films and case studies. Keep personal working files outside the public directory.
 
-To update the portfolio through ChatGPT, specify the repository, attach the new material and ask for the changes to be published. The live page updates when the changes reach the publishing branch. Review the deployment in the repository’s Actions tab.
+To publish an update from ChatGPT, attach any new material and ask for the edits to be pushed to `main` in this repository. Each push triggers GitHub Pages. Check the latest [deployment](https://github.com/nashanjh29/nashanjhstudio/actions) and then open the affected page on the custom domain to verify it.
 
 ## AURA and FurniHub walkthroughs
 
