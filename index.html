@@ -9,7 +9,7 @@
 <title>Naveen Kumar Paswan — From Textile to Product Design</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' rx='12' fill='%23050505'/%3E%3Cpath fill='white' d='M7 47V13h8l13 20V13h8v13l10-13h10L42 29l14 18H46L36 33v14h-8L15 27v20z'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="portfolio.css">
-<link rel="stylesheet" href="projects.css?v=fh1"></head>
+<link rel="stylesheet" href="projects.css?v=aura2"></head>
 <body>
 <svg class="defs" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
   <symbol id="nk" viewBox="0 0 64 37"><g fill="currentColor" transform="translate(6.2 1) skewX(-10)">
@@ -134,17 +134,30 @@
         <p class="b-error" hidden>This browser couldn’t play the film. <a class="b-text" download="MediKram_Journey.mp4">Save video</a></p>
       </figure></div>
     </article>
-    <article class="bloom-entry ns au" data-project="aura" aria-labelledby="au-title">
+    <article id="aura" class="bloom-entry ns au" data-project="aura" aria-labelledby="au-title">
       <div class="bloom-copy">
         <p class="b-kicker"><svg aria-hidden="true"><use href="#spark"/></svg> M.Des thesis · DTU</p>
         <h3 id="au-title">AURA<span class="stop">.</span></h3>
-        <p class="b-question">Why do I have to be the one connecting my apps?</p>
-        <p class="b-body">An Android concept that takes a request in Hindi, English or Hinglish and brings the next steps together for review.</p>
-        <div class="b-actions"><button class="b-major" data-story="au" aria-haspopup="dialog" aria-controls="au-case">View case study <span aria-hidden="true">↗</span></button><a class="b-text" href="https://www.figma.com/proto/rALYqC6yKRXAdcQcLvivwR/AURA-Case-Study?node-id=811-6915&amp;p=f&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=705%3A6085&amp;starting-point-node-id=811%3A6915" target="_blank" rel="noopener noreferrer">Try prototype <span aria-hidden="true">↗</span></a></div>
+        <p class="b-question">What if my phone planned the evening and stopped before spending a rupee?</p>
+        <p class="b-body">An Android concept for India that brings dinner, movie tickets and a ride into one plan. I can change any part before I pay.</p>
+        <div class="b-actions"><button class="b-major" data-story="au" aria-haspopup="dialog" aria-controls="au-case">View case study <span aria-hidden="true">↗</span></button><a class="b-text" href="https://www.figma.com/proto/H32EYMd0IP1OrvykU2y1PO/AURA?node-id=3-31&amp;page-id=0%3A1&amp;starting-point-node-id=3-31&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Try prototype <span aria-hidden="true">↗</span></a></div>
       </div>
-      <button class="b-work-slot ns-art au-art" data-story="au" aria-label="Open the AURA thesis project" aria-controls="au-case" aria-haspopup="dialog">
-        <img src="aura/cover.webp" alt="AURA’s Android interface for Ramesh, showing a refill to review" loading="lazy" width="808" height="632">
-        <span class="au-track" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <div class="b-work-slot au-slot"><figure class="b-movie au-film" aria-label="AURA walkthrough" data-label="AURA walkthrough">
+        <div class="b-screen">
+          <video id="au-walkthrough" autoplay muted loop playsinline webkit-playsinline preload="metadata" width="1280" height="960" poster="aura/walkthrough.jpg" data-src="aura/walkthrough.mp4" aria-label="AURA walkthrough, silent" aria-describedby="au-walkthrough-desc" controls></video>
+          <div class="b-hit" hidden aria-hidden="true"><span class="b-start" aria-hidden="true"><svg viewBox="0 0 32 32"><path fill="currentColor" d="M9 5 27 16 9 27Z"/></svg></span></div>
+        </div>
+        <figcaption class="b-controls" hidden>
+          <button class="b-toggle" type="button" aria-label="Play AURA walkthrough" aria-controls="au-walkthrough"><svg viewBox="0 0 28 28" aria-hidden="true"><path class="b-play" fill="currentColor" d="M8 4 24 14 8 24Z"/><path class="b-pause" stroke="currentColor" stroke-width="4" d="M9 5v18M19 5v18"/></svg></button>
+          <div class="b-time-track"><div class="mk-line" aria-hidden="true"><i style="left:10.055%"></i><i style="left:24.545%"></i><i style="left:36.421%"></i><i style="left:43.383%"></i><i style="left:59.437%"></i><i style="left:68.907%"></i><i style="left:80.320%"></i></div><input type="range" min="0" max="193.933" step=".05" value="0" aria-label="Seek through AURA walkthrough" aria-controls="au-walkthrough"></div>
+          <span class="b-clock"><span>0:00</span> / 3:14</span>
+          <button class="b-expand" aria-label="Expand AURA walkthrough" title="Expand AURA walkthrough"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></button>
+        </figcaption>
+        <p class="sr" id="au-walkthrough-desc">Eight chapters show how AURA handles permissions, a late message, evening plans, payments, Hindi access, saved routines, spending limits and a suspicious call.</p>
+        <p class="b-error" hidden>This browser couldn’t play the film. <a class="b-text" download="AURA_Walkthrough.mp4">Save video</a></p>
+      </figure></div>
+      <button hidden class="b-work-slot ns-art au-art" data-story="au" aria-controls="au-case" aria-label="Open the AURA case study" aria-haspopup="dialog">
+        <img src="aura/walkthrough.jpg" loading="lazy" width="1280" height="960" alt="AURA home screen with an evening plan in Connaught Place">
       </button>
     </article>
     <article id="furnihub" class="bloom-entry ns fh" data-project="furnihub" aria-labelledby="fh-title">
@@ -637,75 +650,169 @@
  <div class="b-sticky">
     <div class="shell b-top">
      <button class="b-return x" aria-label="Back to work"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 12H3m8-8-8 8 8 8"/></svg><span>Work</span></button>
-     <button class="b-word" data-go="au-head" aria-label="Back to AURA cover">AURA<i>.</i></button><a class="b-pdf" href="https://www.figma.com/proto/rALYqC6yKRXAdcQcLvivwR/AURA-Case-Study?node-id=947-3102&amp;p=f&amp;t=UXNvPrzeFFoqDuuv-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=263%3A178" target="_blank" rel="noopener noreferrer" aria-label="Open AURA in Figma">Figma ↗</a>
+     <button class="b-word" data-go="au-head" aria-label="Back to AURA cover">AURA<i>.</i></button><a class="b-pdf" href="aura/AURA_Case_Study.pdf" download="AURA_Case_Study.pdf" aria-label="Download the 30-page AURA case study PDF">PDF ↓</a>
     </div><div class="b-progress" aria-hidden="true"></div>
    </div>
  <article class="b-story shell">
   <div class="bc-cover b-pair">
    <div class="bc-intro">
-    <div class="b-kicker"><svg aria-hidden="true"><use href="#spark"/></svg> AURA · M.Des thesis</div>
-    <h2 id="au-head" tabindex="-1">One request, several apps<span class="stop">.</span></h2>
-    <p class="b-lead">A dinner booking, two movie tickets and a ride home make up one evening. Why does the person planning it have to keep the whole itinerary in their head?</p>
-    <div class="b-actions"><a class="b-major" href="https://www.figma.com/proto/rALYqC6yKRXAdcQcLvivwR/AURA-Case-Study?node-id=811-6915&amp;p=f&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=705%3A6085&amp;starting-point-node-id=811%3A6915" target="_blank" rel="noopener noreferrer">Try prototype <span aria-hidden="true">↗</span></a><button class="b-text" data-go="au-flows">Compare flows ↓</button></div>
+    <div class="b-kicker"><svg aria-hidden="true"><use href="#spark"/></svg> AURA · Android interaction design</div>
+    <h2 id="au-head" tabindex="-1">Where should my phone stop<span class="stop">?</span></h2>
+    <p class="b-lead">I wanted my phone to find a table, tickets and a ride. I still wanted to see the cost and choose what to book.</p>
+    <div class="b-actions"><button class="b-major" data-go="au-flows">Explore 8 chapters <span aria-hidden="true">↓</span></button><a class="b-text" href="https://www.figma.com/proto/H32EYMd0IP1OrvykU2y1PO/AURA?node-id=3-31&amp;page-id=0%3A1&amp;starting-point-node-id=3-31&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Try prototype <span aria-hidden="true">↗</span></a></div>
    </div>
-   <figure class="au-photo"><img src="aura/devices.webp" width="1400" height="1637" alt="AURA on Android, with standard and accessible home screens" loading="lazy"></figure>
+   <div id="au-hero" class="b-case-media">
+    <figure class="au-sheet"><img width="1280" height="960" src="aura/walkthrough.jpg" loading="lazy" alt="AURA, an Android concept for India"></figure>
+   </div>
   </div>
   <div class="b-facts">
-    <div><span>Degree</span>M.Des in Product Design</div>
+    <div><span>Master’s thesis</span>Product Design · May 2026</div>
     <div><span>Institution</span>Delhi Technological University (DTU)</div>
-    <div><span>Thesis</span>AURA — Rethinking the Mobile OS Interaction Layer for India</div>
+    <div><span>My role</span>Independent research, journey mapping and prototyping, supervised by Prof. Deepika Kashyap.</div>
   </div>
   <section class="bc-section">
-    <p class="b-index">01 / Research</p>
-    <h3>What gets lost between apps<span class="stop">?</span></h3>
-    <p class="b-deck">I watched people switch apps to finish everyday tasks. Each switch meant remembering a time, a price or an address while looking for the next piece of information.</p>
+    <p class="b-index">01 / Fieldwork</p>
+    <h3>“By the time I have planned it, I do not want to go anymore.”</h3>
+    <p class="b-deck">One participant put the problem into words. I surveyed 47 people across five Indian cities and interviewed 15 people as they worked through everyday tasks on their own phones.</p>
     <div class="b-numbers">
-     <div><strong>47</strong><h4>Survey responses</h4><p>People across five Indian cities described where they lost their place in a task.</p></div>
-     <div><strong>15</strong><h4>Contextual interviews</h4><p>Over 45 to 60 minutes, participants walked me through tasks on their own phones.</p></div>
-     <div><strong>8</strong><h4>AI assistants</h4><p>I compared how existing assistants moved from understanding a request to taking action.</p></div>
+     <div><strong>67%</strong><h4>Gave up on a task</h4><p>These respondents abandoned a task with multiple steps at least once a week.</p></div>
+     <div><strong>3.2</strong><h4>App switches</h4><p>That was the average I observed each time someone tried to plan an evening.</p></div>
+     <div><strong>15/15</strong><h4>Asked how it knew</h4><p>Every interviewee wanted to understand where a suggestion came from.</p></div>
     </div>
-    <p class="b-small">This was a design research project. The screens illustrate proposed interactions on Android.</p>
-  </section>
-  <section class="bc-section" id="au-flows" tabindex="-1">
-   <p class="b-index">02 / Interaction design</p>
-   <h3>Where should AURA pause<span class="stop">?</span></h3>
-   <p class="b-deck">I designed two ways to review a plan. Both keep the final decision with the person who asked.</p>
-   <div class="ns-tabs" role="group" aria-label="Switch AURA scenarios">
-     <button aria-pressed="true" data-au="evening">Plan an evening</button>
-     <button aria-pressed="false" data-au="refill">Order a refill</button>
-   </div>
-   <div class="au-scroll" tabindex="0" role="region" aria-label="Five AURA screens in sequence. Scroll horizontally on small screens.">
-    <div class="au-strip"><img loading="lazy" src="aura/study.png" width="1400" height="17605" alt="Date night in five screens, from a request to an editable itinerary and payment review"></div>
-   </div>
-   <div class="ns-three" data-flow="evening">
-    <div><h4>Ask once</h4><p>The person describes a night out. The Intent Bar accepts voice or text, including Hinglish.</p></div>
-    <div><h4>See the plan</h4><p>An Action Card puts dinner, film and cab options side by side. A change of time can be checked against the rest of the evening.</p></div>
-    <div><h4>Review the cost</h4><p>The person can check the itemised total and choose whether to pay. Saving the routine is a separate choice.</p></div>
-   </div>
-   <div class="ns-three" data-flow="refill" hidden>
-    <div><h4>Speak in Hindi</h4><p>Ramesh starts with a voice request for his usual refill. Accessible Mode gives him one decision per screen.</p></div>
-    <div><h4>Check the order</h4><p>Large bilingual labels put the item, price and delivery details together. Ramesh can review the payment method before confirming.</p></div>
-    <div><h4>Keep the receipt</h4><p>A confirmation shows what was ordered and where it will arrive. He can return to it without retracing each step.</p></div>
-   </div>
   </section>
   <section class="bc-section">
-    <p class="b-index">03 / Control</p>
-    <h3>Let me read it first<span class="stop">.</span></h3>
-    <p class="b-deck">Even a simple “tell Rahul I’m late” needs a pause. AURA can check the calendar and draft the message. I wanted the person sending it to see who will receive it, change the words and decide when to send.</p>
-    <div class="au-demo">
-     <div><span class="b-small">Try the message preview · Simulation</span><p class="au-ask">“Tell Rahul I’m running twenty minutes late for standup.”</p></div>
+    <p class="b-index">02 / Designing the home screen</p>
+    <div class="b-pair au-iteration">
      <div>
-      <label for="au-edit">Draft for Rahul</label>
-      <textarea id="au-edit" rows="4" maxlength="320">Hi Rahul, I’ll be about 20 minutes late for our 10 am standup. Please start without me.</textarea>
-      <div class="ns-actions"><button class="b-major" id="au-review">Review draft</button><button class="b-text" id="au-reset">Reset</button></div>
-      <div id="au-readback" role="status"></div>
-      <small class="b-small">This example stays in your browser. No message is sent.</small>
+      <h3>One plan gets the spotlight<span class="stop">.</span></h3>
+      <p class="b-deck">My first screen put traffic, groceries and a gym reminder next to the request field. I cut it down to a single evening plan, showed why it appeared and kept the next action in reach.</p>
+      <p class="b-small">Select a screen to look closer.</p>
+     </div>
+     <div class="au-phones">
+      <figure><button class="au-zoom" aria-haspopup="dialog" aria-label="Enlarge screen. Early home screen with several competing cards"><img src="aura/early-home.png" width="393" height="852" loading="lazy" alt="Early home screen with several competing cards"></button><figcaption>First version</figcaption></figure>
+      <figure><button class="au-zoom" aria-haspopup="dialog" aria-label="Enlarge screen. Revised AURA home screen with one evening plan"><img src="aura/home.png" width="412" height="892" loading="lazy" alt="Revised AURA home screen with one evening plan"></button><figcaption>Redesign</figcaption></figure>
      </div>
     </div>
-    <div class="b-actions"><a class="b-text" href="https://www.figma.com/proto/rALYqC6yKRXAdcQcLvivwR/AURA-Case-Study?node-id=947-3102&amp;p=f&amp;t=UXNvPrzeFFoqDuuv-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=263%3A178" target="_blank" rel="noopener noreferrer">Full case study in Figma <span aria-hidden="true">↗</span></a> <a class="b-text" href="https://www.behance.net/gallery/249529749/AURA-The-OS-never-coordinated-AURA-does" target="_blank" rel="noopener noreferrer">View on Behance <span aria-hidden="true">↗</span></a></div>
+  </section>
+  <section class="bc-section" id="au-flows" tabindex="-1">
+   <p class="b-index">03 / Interactive walkthrough</p>
+   <h3>Eight moments to decide<span class="stop">.</span></h3>
+   <p class="b-deck">Pick a chapter to compare the screens, watch the decision play out or try it in Figma.</p>
+   <div class="au-choices" role="group" aria-label="AURA chapters">
+     <button data-au="setup" aria-controls="au-setup" aria-pressed="false"><span>01</span>Setup</button>
+     <button data-au="message" aria-controls="au-message" aria-pressed="false"><span>02</span>Message</button>
+     <button data-au="evening" aria-controls="au-evening" aria-pressed="true"><span>03</span>Evening</button>
+     <button data-au="payment" aria-controls="au-payment" aria-pressed="false"><span>04</span>Payment</button>
+     <button data-au="access" aria-controls="au-access" aria-pressed="false"><span>05</span>Access</button>
+     <button data-au="memory" aria-controls="au-memory" aria-pressed="false"><span>06</span>Memory</button>
+     <button data-au="rules" aria-controls="au-rules" aria-pressed="false"><span>07</span>Rules</button>
+     <button data-au="sahyog" aria-controls="au-sahyog" aria-pressed="false"><span>08</span>Sahyog</button>
+   </div>
+   <div class="au-scenes" aria-live="polite">
+    <div class="au-scene" data-flow="setup" id="au-setup" hidden>
+     <div class="au-note">
+      <span class="b-index">01 / Setup</span>
+      <h4>Can I say no?</h4>
+      <p>I moved calendar access into the task that needs it. AURA explains why it wants the meeting time and invitees. If I decline, I can still pick a contact myself.</p>
+      <div class="b-actions"><button class="b-major" data-cover-cue data-cue="5" aria-controls="au-walkthrough" aria-label="Watch Setup from 0:05"><span aria-hidden="true">▶</span> Watch from 0:05</button><a class="b-text" href="https://www.figma.com/proto/H32EYMd0IP1OrvykU2y1PO/AURA?node-id=3-152&amp;page-id=0%3A1&amp;starting-point-node-id=3-152&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Try this flow <span aria-hidden="true">↗</span></a></div>
+     </div>
+     <div class="au-phones"><button class="au-zoom" aria-haspopup="dialog" aria-label="Enlarge screen. Calendar access for one session, with an option to keep it off"><img src="aura/calendar.png" width="412" height="892" loading="lazy" alt="Calendar access for one session, with an option to keep it off"></button><button class="au-zoom" aria-haspopup="dialog" aria-label="Enlarge screen. Choosing a contact manually with calendar access off"><img src="aura/manual.png" width="412" height="892" loading="lazy" alt="Choosing a contact manually with calendar access off"></button></div>
+    </div>
+    <div class="au-scene" data-flow="message" id="au-message" hidden>
+     <div class="au-note">
+      <span class="b-index">02 / Message</span>
+      <h4>Twenty minutes late. Why?</h4>
+      <p>My first draft blamed traffic. I’d never said why I was late. Now I can check the Hinglish transcript, confirm which Rahul I mean and edit the WhatsApp message before I send it.</p>
+      <div class="b-actions"><button class="b-major" data-cover-cue data-cue="19.5" aria-controls="au-walkthrough" aria-label="Watch Message from 0:19"><span aria-hidden="true">▶</span> Watch from 0:19</button><a class="b-text" href="https://www.figma.com/proto/H32EYMd0IP1OrvykU2y1PO/AURA?node-id=3-625&amp;page-id=0%3A1&amp;starting-point-node-id=3-625&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Try this flow <span aria-hidden="true">↗</span></a></div>
+     </div>
+     <div class="au-phones"><button class="au-zoom" aria-haspopup="dialog" aria-label="Enlarge screen. Hinglish request transcribed for review"><img src="aura/transcript.png" width="412" height="892" loading="lazy" alt="Hinglish request transcribed for review"></button><button class="au-zoom" aria-haspopup="dialog" aria-label="Enlarge screen. A message to Rahul with the delay and no invented excuse"><img src="aura/draft.png" width="412" height="892" loading="lazy" alt="A message to Rahul with the delay and no invented excuse"></button></div>
+    </div>
+    <div class="au-scene" data-flow="evening" id="au-evening">
+     <div class="au-note">
+      <span class="b-index">03 / Evening</span>
+      <h4>The cinema times out.</h4>
+      <p>The café and cab have already replied. I kept their prices on screen and gave the cinema its own retry button. I can also skip the film and keep the rest of my evening in Connaught Place.</p>
+      <div class="b-actions"><button class="b-major" data-cover-cue data-cue="47.6" aria-controls="au-walkthrough" aria-label="Watch Evening from 0:47"><span aria-hidden="true">▶</span> Watch from 0:47</button><a class="b-text" href="https://www.figma.com/proto/H32EYMd0IP1OrvykU2y1PO/AURA?node-id=4-785&amp;page-id=0%3A1&amp;starting-point-node-id=4-785&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Try this flow <span aria-hidden="true">↗</span></a></div>
+     </div>
+     <div class="au-phones"><button class="au-zoom" aria-haspopup="dialog" aria-label="Enlarge screen. The café and ride are still available while the cinema times out"><img src="aura/timeout.png" width="412" height="892" loading="lazy" alt="The café and ride are still available while the cinema times out"></button><button class="au-zoom" aria-haspopup="dialog" aria-label="Enlarge screen. A single evening plan with the ride, table and film"><img src="aura/evening.png" width="412" height="892" loading="lazy" alt="A single evening plan with the ride, table and film"></button></div>
+    </div>
+    <div class="au-scene" data-flow="payment" id="au-payment" hidden>
+     <div class="au-note">
+      <span class="b-index">04 / Payment</span>
+      <h4>₹660 now. ₹245 later.</h4>
+      <p>The table costs ₹100 and the tickets ₹560. With the estimated cab fare, that makes ₹905. The payment app handles each approval. If a charge is pending, AURA lets me check its status before trying again.</p>
+      <div class="b-actions"><button class="b-major" data-cover-cue data-cue="70.633" aria-controls="au-walkthrough" aria-label="Watch Payment from 1:10"><span aria-hidden="true">▶</span> Watch from 1:10</button><a class="b-text" href="https://www.figma.com/proto/H32EYMd0IP1OrvykU2y1PO/AURA?node-id=4-1193&amp;page-id=0%3A1&amp;starting-point-node-id=4-1193&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Try this flow <span aria-hidden="true">↗</span></a></div>
+     </div>
+     <div class="au-phones"><button class="au-zoom" aria-haspopup="dialog" aria-label="Enlarge screen. A ₹660 UPI payment and a ₹245 cash fare"><img src="aura/total.png" width="412" height="892" loading="lazy" alt="A ₹660 UPI payment and a ₹245 cash fare"></button><button class="au-zoom" aria-haspopup="dialog" aria-label="Enlarge screen. The café payment is complete and the ticket payment is pending"><img src="aura/pending.png" width="412" height="892" loading="lazy" alt="The café payment is complete and the ticket payment is pending"></button></div>
+    </div>
+    <div class="au-scene" data-flow="access" id="au-access" hidden>
+     <div class="au-note">
+      <span class="b-index">05 / Access</span>
+      <h4>One decision at a time.</h4>
+      <p>Ramesh chooses Hindi and the reading layout separately. He can review his ₹160 refill without speaking. After he sends the request, the receipt says the pharmacy still needs to check it.</p>
+      <div class="b-actions"><button class="b-major" data-cover-cue data-cue="84.133" aria-controls="au-walkthrough" aria-label="Watch Access from 1:24"><span aria-hidden="true">▶</span> Watch from 1:24</button><a class="b-text" href="https://www.figma.com/proto/H32EYMd0IP1OrvykU2y1PO/AURA?node-id=5-1439&amp;page-id=0%3A1&amp;starting-point-node-id=5-1439&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Try this flow <span aria-hidden="true">↗</span></a></div>
+     </div>
+     <div class="au-phones"><button class="au-zoom" aria-haspopup="dialog" aria-label="Enlarge screen. Hindi order review with a ₹160 cash payment"><img src="aura/review.png" width="412" height="892" loading="lazy" alt="Hindi order review with a ₹160 cash payment"></button><button class="au-zoom" aria-haspopup="dialog" aria-label="Enlarge screen. Hindi receipt showing the pharmacy request awaits review"><img src="aura/receipt.png" width="412" height="892" loading="lazy" alt="Hindi receipt showing the pharmacy request awaits review"></button></div>
+    </div>
+    <div class="au-scene" data-flow="memory" id="au-memory" hidden>
+     <div class="au-note">
+      <span class="b-index">06 / Memory</span>
+      <h4>Why this suggestion?</h4>
+      <p>AURA shows the 12 evenings behind a Tuesday suggestion. I replaced a network diagram with a short list so I can see the source, change the reminder time or remove the routine.</p>
+      <div class="b-actions"><button class="b-major" data-cover-cue data-cue="115.267" aria-controls="au-walkthrough" aria-label="Watch Memory from 1:55"><span aria-hidden="true">▶</span> Watch from 1:55</button><a class="b-text" href="https://www.figma.com/proto/H32EYMd0IP1OrvykU2y1PO/AURA?node-id=5-1782&amp;page-id=0%3A1&amp;starting-point-node-id=5-1782&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Try this flow <span aria-hidden="true">↗</span></a></div>
+     </div>
+     <div class="au-phones"><button class="au-zoom" aria-haspopup="dialog" aria-label="Enlarge screen. A list of saved routines and controls for learning"><img src="aura/memory.png" width="412" height="892" loading="lazy" alt="A list of saved routines and controls for learning"></button><button class="au-zoom" aria-haspopup="dialog" aria-label="Enlarge screen. The Tuesday evening routine, its history and a delete option"><img src="aura/pattern.png" width="412" height="892" loading="lazy" alt="The Tuesday evening routine, its history and a delete option"></button></div>
+    </div>
+    <div class="au-scene" data-flow="rules" id="au-rules" hidden>
+     <div class="au-note">
+      <span class="b-index">07 / Rules</span>
+      <h4>When should AURA ask?</h4>
+      <p>I designed the Action Vault so people can flag amounts over ₹300 or ₹500, or review every amount. The threshold adds a reminder. Each payment still needs approval.</p>
+      <div class="b-actions"><button class="b-major" data-cover-cue data-cue="133.633" aria-controls="au-walkthrough" aria-label="Watch Rules from 2:13"><span aria-hidden="true">▶</span> Watch from 2:13</button><a class="b-text" href="https://www.figma.com/proto/H32EYMd0IP1OrvykU2y1PO/AURA?node-id=5-2070&amp;page-id=0%3A1&amp;starting-point-node-id=5-2070&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Try this flow <span aria-hidden="true">↗</span></a></div>
+     </div>
+     <div class="au-phones"><button class="au-zoom" aria-haspopup="dialog" aria-label="Enlarge screen. Action Vault with spending, message and permission settings"><img src="aura/vault.png" width="412" height="892" loading="lazy" alt="Action Vault with spending, message and permission settings"></button><button class="au-zoom" aria-haspopup="dialog" aria-label="Enlarge screen. A choice of review thresholds for payments"><img src="aura/limit.png" width="412" height="892" loading="lazy" alt="A choice of review thresholds for payments"></button></div>
+    </div>
+    <div class="au-scene" data-flow="sahyog" id="au-sahyog" hidden>
+     <div class="au-note">
+      <span class="b-index">08 / Sahyog</span>
+      <h4>Who gets to help?</h4>
+      <p>In this companion concept, a caller asks Ramesh to forward his calls. AURA explains the risk. Ramesh can share a short note with Priya. She can suggest a block, but only Ramesh can apply or undo it.</p>
+      <div class="b-actions"><button class="b-major" data-cover-cue data-cue="155.767" aria-controls="au-walkthrough" aria-label="Watch Sahyog from 2:35"><span aria-hidden="true">▶</span> Watch from 2:35</button><a class="b-text" href="https://www.figma.com/proto/H32EYMd0IP1OrvykU2y1PO/AURA?node-id=6-1789&amp;page-id=0%3A1&amp;starting-point-node-id=6-1789&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Try this flow <span aria-hidden="true">↗</span></a></div>
+     </div>
+     <div class="au-phones"><button class="au-zoom" aria-haspopup="dialog" aria-label="Enlarge screen. A warning that explains the call forwarding request"><img src="aura/warning.png" width="412" height="892" loading="lazy" alt="A warning that explains the call forwarding request"></button><button class="au-zoom" aria-haspopup="dialog" aria-label="Enlarge screen. Ramesh can accept or decline Priya’s suggestion to block the number"><img src="aura/suggestion.png" width="412" height="892" loading="lazy" alt="Ramesh can accept or decline Priya’s suggestion to block the number"></button></div>
+    </div>
+   </div>
+   <p class="b-small">Service responses, prices and approvals are simulated. Sahyog is a companion design exploration.</p>
+  </section>
+  <section class="bc-section">
+    <p class="b-index">04 / Design system</p>
+    <h3>Two scripts, the same choices<span class="stop">.</span></h3>
+    <p class="b-deck">I gave Hindi labels more vertical space and let the buttons grow with the text. Warnings explain what happened in words, so nobody has to rely on colour alone.</p>
+    <div class="ns-tabs" role="group" aria-label="AURA design system">
+     <button data-system="components" aria-pressed="true">Controls</button>
+     <button data-system="typography" aria-pressed="false">Type</button>
+     <button data-system="palette" aria-pressed="false">Colour</button>
+    </div>
+    <div class="au-system">
+     <button class="au-zoom" aria-label="Enlarge AURA controls" data-board="components" aria-haspopup="dialog"><img src="aura/components.png" loading="lazy" width="1440" height="545" alt="Review, cancel, keyboard focus, delete and Hindi actions with status messages"></button>
+     <button hidden class="au-zoom" aria-label="Enlarge AURA type samples" data-board="typography" aria-haspopup="dialog"><img src="aura/typography.png" loading="lazy" width="1440" height="545" alt="English type in Manrope and Hindi type in Noto Sans Devanagari"></button>
+     <button hidden class="au-zoom" aria-label="Enlarge AURA colour palette" data-board="palette" aria-haspopup="dialog"><img src="aura/palette.png" loading="lazy" width="1440" height="545" alt="Near-black canvas, violet actions, mint success and amber caution colours"></button>
+    </div>
+    <a class="b-text" href="https://www.figma.com/design/H32EYMd0IP1OrvykU2y1PO?node-id=10-1994" target="_blank" rel="noopener noreferrer">Explore the design system <span aria-hidden="true">↗</span></a>
+  </section>
+  <section class="bc-section b-end">
+    <p class="b-index">05 / Validation</p>
+    <h3>Could Ramesh finish on his own<span class="stop">?</span></h3>
+    <p class="b-deck">I checked 28 colour pairs, 459 tap areas and 111 reachable frames in Figma. The prototype still needs testing on Android with TalkBack, larger text and people who use these services.</p>
+    <p class="b-small">Older adults made up just 4% of the survey. Next, I’d ask them to try the refill on their own phones and track where they need help. I haven’t measured a change in completion time or trust yet.</p>
+    <div class="b-actions"><a class="b-major" href="aura/AURA_Case_Study.pdf" download="AURA_Case_Study.pdf">Full case study · 30 pages <span aria-hidden="true">↓</span></a><a class="b-text" href="https://www.figma.com/proto/H32EYMd0IP1OrvykU2y1PO/AURA?node-id=3-31&amp;page-id=0%3A1&amp;starting-point-node-id=3-31&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Try prototype <span aria-hidden="true">↗</span></a></div>
   </section>
   <div class="b-bottom"><button class="back">← Back to work</button><button data-go="au-head">Back to cover ↑</button></div>
  </article>
+</dialog>
+<dialog id="au-detail" aria-label="Enlarged AURA screen">
+  <button class="x" aria-label="Close enlarged screen">×</button>
+  <div tabindex="0" role="region" aria-label="Enlarged image"><img alt=""></div>
 </dialog>
 <dialog class="ns fh" id="fh-case" aria-labelledby="fh-head">
  <div class="b-sticky">
@@ -825,7 +932,7 @@
     </article>
   </div>
 </dialog>
-<script src="portfolio.js?v=fh1"></script>
+<script src="portfolio.js?v=aura2"></script>
 <!--
 Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
 
