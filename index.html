@@ -4,12 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#faf9f6">
-<meta name="description" content="Naveen Kumar Paswan — textile and product designer, PhD researcher at IIT Jodhpur. Explore Bloom, MediKram, AURA and FurniHub.">
+<meta name="description" content="Naveen Kumar Paswan — textile and product designer, PhD researcher at IIT Jodhpur. Explore FurniHub, MediKram, Bloom, AURA, Traffic OS and SecureTouch+.">
 <meta name="author" content="Naveen Kumar Paswan">
 <title>Naveen Kumar Paswan — From Textile to Product Design</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' rx='12' fill='%23050505'/%3E%3Cpath fill='white' d='M7 47V13h8l13 20V13h8v13l10-13h10L42 29l14 18H46L36 33v14h-8L15 27v20z'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="portfolio.css">
 <link rel="stylesheet" href="projects.css?v=aura11b">
+<link rel="stylesheet" href="studies.css?v=1">
 <link rel="stylesheet" href="resume/cv.css"></head>
 <body>
 <svg class="defs" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -81,7 +82,60 @@
 <section id="work" class="shell section" tabindex="-1" aria-labelledby="work-title">
   <h2 id="work-title">Selected work<span class="stop">.</span></h2>
   <div id="gallery">
-    <article class="bloom-entry" data-project="bloom" aria-labelledby="bloom-title">
+    <article id="furnihub" class="bloom-entry ns fh" data-project="furnihub" aria-labelledby="fh-title">
+      <div class="bloom-copy">
+        <p class="b-kicker"><svg aria-hidden="true"><use href="#spark"/></svg> UX research · Interaction design</p>
+        <h3 id="fh-title">FurniHub<span class="stop">.</span></h3>
+        <p class="b-question">Who approved the extra ₹3,000?</p>
+        <p class="b-body">A furniture shop owner hires a designer for three sofas and two dining sets. Follow the decisions from a spoken brief to the final invoice.</p>
+        <div class="b-actions"><button class="b-major" data-story="fh" aria-haspopup="dialog" aria-controls="fh-case">View case study <span aria-hidden="true">↗</span></button><a class="b-text" href="https://www.figma.com/proto/6J2MY9LTZmMHRarOh1Z5Fw/Furniture-2.0?page-id=0-1&amp;node-id=6-6&amp;starting-point-node-id=6%3A6&amp;scaling=scale-down&amp;content-scaling=fixed" target="_blank" rel="noopener noreferrer">Try prototype <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <div class="b-work-slot fh-slot"><figure class="b-movie fh-film" aria-label="FurniHub walkthrough" data-label="FurniHub walkthrough">
+        <div class="b-screen">
+          <video id="fh-walkthrough" autoplay muted loop playsinline webkit-playsinline preload="metadata" width="1280" height="960" poster="furnihub/walkthrough.jpg" data-src="furnihub/walkthrough.mp4" aria-label="FurniHub walkthrough, silent" aria-describedby="fh-walkthrough-desc" controls></video>
+          <div class="b-hit" hidden aria-hidden="true"><span class="b-start" aria-hidden="true"><svg viewBox="0 0 32 32"><path fill="currentColor" d="M9 5 27 16 9 27Z"/></svg></span></div>
+        </div>
+        <figcaption class="b-controls" hidden>
+          <button class="b-toggle" type="button" aria-label="Play FurniHub walkthrough" aria-controls="fh-walkthrough"><svg viewBox="0 0 28 28" aria-hidden="true"><path class="b-play" fill="currentColor" d="M8 4 24 14 8 24Z"/><path class="b-pause" stroke="currentColor" stroke-width="4" d="M9 5v18M19 5v18"/></svg></button>
+          <div class="b-time-track"><div class="mk-line" aria-hidden="true"></div><input type="range" min="0" max="194.6" step=".05" value="0" aria-label="Seek through FurniHub walkthrough" aria-controls="fh-walkthrough"></div>
+          <span class="b-clock"><span>0:00</span> / 3:15</span>
+          <button class="b-expand" aria-label="Expand FurniHub walkthrough" title="Expand FurniHub walkthrough"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></button>
+        </figcaption>
+        <p class="sr" id="fh-walkthrough-desc">Anil hires a designer for his furniture shop, reviews a quote, approves a change of timber and checks the final invoice.</p>
+        <p class="b-error" hidden>This browser couldn’t play the film. <a class="b-text" download="FurniHub_Walkthrough.mp4">Save video</a></p>
+      </figure></div>
+      <button hidden class="b-work-slot ns-art fh-art" data-story="fh" aria-controls="fh-case" aria-label="Open the FurniHub case study" aria-haspopup="dialog">
+        <img src="furnihub/cover.jpg" alt="FurniHub’s home screen against a mustard sofa" loading="lazy" width="687" height="714">
+        <span class="fh-tag" aria-hidden="true"><b>Teak → Walnut</b> +₹3,000</span>
+      </button>
+    </article>
+    <article id="medikram" class="bloom-entry mk" data-project="medikram" aria-labelledby="mk-title">
+      <div class="bloom-copy">
+        <p class="b-kicker"><svg aria-hidden="true"><use href="#spark"/></svg> Service design · IIT Jodhpur</p>
+        <h3 id="mk-title">MediKram<span class="stop">.</span></h3>
+        <p class="b-question">What happens to a prescription once you get home?</p>
+        <p class="b-body">Follow Ramlal’s prescription from a pharmacy counter to a WhatsApp chat, through a doctor’s visit and back to his family.</p>
+        <div class="b-actions">
+          <button class="b-major" id="mk-open" aria-haspopup="dialog" aria-controls="mk-case">View case study <span aria-hidden="true">↗</span></button>
+          <button class="b-text" id="mk-roles" aria-haspopup="dialog" aria-controls="mk-case">Explore four roles <span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+      <div class="b-work-slot" id="mk-home"><figure class="b-movie mk-film" aria-label="MediKram full journey" data-label="full journey">
+        <div class="b-screen">
+          <video id="mk-journey" autoplay muted loop playsinline webkit-playsinline preload="auto" width="1280" height="960" poster="medikram/Journey.jpg" src="medikram/Journey.mp4" aria-label="MediKram full journey, silent" aria-describedby="mk-journey-desc" controls></video>
+          <div class="b-hit" hidden aria-hidden="true"><span class="b-start" aria-hidden="true"><svg viewBox="0 0 32 32"><path fill="currentColor" d="M9 5 27 16 9 27Z"/></svg></span></div>
+        </div>
+        <figcaption class="b-controls" hidden>
+          <button class="b-toggle" type="button" aria-label="Play full journey" aria-controls="mk-journey"><svg viewBox="0 0 28 28" aria-hidden="true"><path class="b-play" fill="currentColor" d="M8 4 24 14 8 24Z"/><path class="b-pause" stroke="currentColor" stroke-width="4" d="M9 5v18M19 5v18"/></svg></button>
+          <div class="b-time-track"><div class="mk-line" aria-hidden="true"><i style="left:2.9412%"></i><i style="left:23.5294%"></i><i style="left:50.5882%"></i><i style="left:71.7647%"></i></div><input type="range" min="0" max="170" step=".05" value="0" aria-label="Seek through full journey" aria-controls="mk-journey"></div>
+          <span class="b-clock"><span>0:00</span> / 2:50</span>
+          <button class="b-expand" aria-label="Expand full journey" title="Expand full journey"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></button>
+        </figcaption>
+        <p class="sr" id="mk-journey-desc">The complete prescription journey through the pharmacy, Ramlal’s WhatsApp, the clinic and his family’s phones.</p>
+        <p class="b-error" hidden>This browser couldn’t play the film. <a class="b-text" download="MediKram_Journey.mp4">Save video</a></p>
+      </figure></div>
+    </article>
+    <article id="bloom" class="bloom-entry" data-project="bloom" aria-labelledby="bloom-title">
       <div class="bloom-copy">
         <p class="b-kicker"><svg aria-hidden="true"><use href="#spark"/></svg> Dating application · M.Des</p>
         <h3 id="bloom-title">Bloom<span class="stop">.</span></h3>
@@ -109,32 +163,6 @@
       </figure>
       </div>
     </article>
-    <article class="bloom-entry mk" data-project="medikram" aria-labelledby="mk-title">
-      <div class="bloom-copy">
-        <p class="b-kicker"><svg aria-hidden="true"><use href="#spark"/></svg> Service design · IIT Jodhpur</p>
-        <h3 id="mk-title">MediKram<span class="stop">.</span></h3>
-        <p class="b-question">What happens to a prescription once you get home?</p>
-        <p class="b-body">Follow Ramlal’s prescription from a pharmacy counter to a WhatsApp chat, through a doctor’s visit and back to his family.</p>
-        <div class="b-actions">
-          <button class="b-major" id="mk-open" aria-haspopup="dialog" aria-controls="mk-case">View case study <span aria-hidden="true">↗</span></button>
-          <button class="b-text" id="mk-roles" aria-haspopup="dialog" aria-controls="mk-case">Explore four roles <span aria-hidden="true">↗</span></button>
-        </div>
-      </div>
-      <div class="b-work-slot" id="mk-home"><figure class="b-movie mk-film" aria-label="MediKram full journey" data-label="full journey">
-        <div class="b-screen">
-          <video id="mk-journey" autoplay muted loop playsinline webkit-playsinline preload="auto" width="1280" height="960" poster="medikram/Journey.jpg" src="medikram/Journey.mp4" aria-label="MediKram full journey, silent" aria-describedby="mk-journey-desc" controls></video>
-          <div class="b-hit" hidden aria-hidden="true"><span class="b-start" aria-hidden="true"><svg viewBox="0 0 32 32"><path fill="currentColor" d="M9 5 27 16 9 27Z"/></svg></span></div>
-        </div>
-        <figcaption class="b-controls" hidden>
-          <button class="b-toggle" type="button" aria-label="Play full journey" aria-controls="mk-journey"><svg viewBox="0 0 28 28" aria-hidden="true"><path class="b-play" fill="currentColor" d="M8 4 24 14 8 24Z"/><path class="b-pause" stroke="currentColor" stroke-width="4" d="M9 5v18M19 5v18"/></svg></button>
-          <div class="b-time-track"><div class="mk-line" aria-hidden="true"><i style="left:2.9412%"></i><i style="left:23.5294%"></i><i style="left:50.5882%"></i><i style="left:71.7647%"></i></div><input type="range" min="0" max="170" step=".05" value="0" aria-label="Seek through full journey" aria-controls="mk-journey"></div>
-          <span class="b-clock"><span>0:00</span> / 2:50</span>
-          <button class="b-expand" aria-label="Expand full journey" title="Expand full journey"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></button>
-        </figcaption>
-        <p class="sr" id="mk-journey-desc">The complete prescription journey through the pharmacy, Ramlal’s WhatsApp, the clinic and his family’s phones.</p>
-        <p class="b-error" hidden>This browser couldn’t play the film. <a class="b-text" download="MediKram_Journey.mp4">Save video</a></p>
-      </figure></div>
-    </article>
     <article id="aura" class="bloom-entry ns au" data-project="aura" aria-labelledby="au-title">
       <div class="bloom-copy">
         <p class="b-kicker"><svg aria-hidden="true"><use href="#spark"/></svg> M.Des thesis · DTU</p>
@@ -161,31 +189,56 @@
         <img src="aura/walkthrough.jpg?v=1.1" loading="lazy" width="1600" height="1200" alt="AURA voice request over a route in Maps">
       </button>
     </article>
-    <article id="furnihub" class="bloom-entry ns fh" data-project="furnihub" aria-labelledby="fh-title">
+    <article id="traffic-os" class="bloom-entry ns tc study" data-project="traffic-os" aria-labelledby="tc-title">
       <div class="bloom-copy">
-        <p class="b-kicker"><svg aria-hidden="true"><use href="#spark"/></svg> UX research · Interaction design</p>
-        <h3 id="fh-title">FurniHub<span class="stop">.</span></h3>
-        <p class="b-question">Who approved the extra ₹3,000?</p>
-        <p class="b-body">A furniture shop owner hires a designer for three sofas and two dining sets. Follow the decisions from a spoken brief to the final invoice.</p>
-        <div class="b-actions"><button class="b-major" data-story="fh" aria-haspopup="dialog" aria-controls="fh-case">View case study <span aria-hidden="true">↗</span></button><a class="b-text" href="https://www.figma.com/proto/6J2MY9LTZmMHRarOh1Z5Fw/Furniture-2.0?page-id=0-1&amp;node-id=6-6&amp;starting-point-node-id=6%3A6&amp;scaling=scale-down&amp;content-scaling=fixed" target="_blank" rel="noopener noreferrer">Try prototype <span aria-hidden="true">↗</span></a></div>
+        <p class="b-kicker"><svg aria-hidden="true"><use href="#spark"/></svg> Interaction design · M.Des</p>
+        <h3 id="tc-title">Traffic OS<span class="stop">.</span></h3>
+        <p class="b-question">Can an ambulance get past a stopped truck?</p>
+        <p class="b-body">A camera goes offline just as traffic builds up at Swargate. I designed a control room console for the officer who has to decide what to check first.</p>
+        <div class="b-actions"><button class="b-major" data-story="tc" aria-haspopup="dialog" aria-controls="tc-case">View case study <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></button><a class="b-text" href="https://www.figma.com/proto/u3AjSOhMNYYSkEmcyLxKFS/Traffic-Command-OS?node-id=7-3&amp;starting-point-node-id=7-3&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Try prototype <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
       </div>
-      <div class="b-work-slot fh-slot"><figure class="b-movie fh-film" aria-label="FurniHub walkthrough" data-label="FurniHub walkthrough">
+      <div class="b-work-slot tc-slot"><figure class="b-movie tc-film" aria-label="Traffic OS walkthrough" data-label="Traffic OS walkthrough">
         <div class="b-screen">
-          <video id="fh-walkthrough" autoplay muted loop playsinline webkit-playsinline preload="metadata" width="1280" height="960" poster="furnihub/walkthrough.jpg" data-src="furnihub/walkthrough.mp4" aria-label="FurniHub walkthrough, silent" aria-describedby="fh-walkthrough-desc" controls></video>
+          <video id="tc-walkthrough" autoplay muted loop playsinline webkit-playsinline preload="metadata" width="1920" height="1080" poster="traffic-os/cover.jpg" data-src="traffic-os/Traffic_OS_Walkthrough.mp4" aria-label="Traffic OS walkthrough, silent" aria-describedby="tc-walkthrough-desc" controls></video>
           <div class="b-hit" hidden aria-hidden="true"><span class="b-start" aria-hidden="true"><svg viewBox="0 0 32 32"><path fill="currentColor" d="M9 5 27 16 9 27Z"/></svg></span></div>
         </div>
         <figcaption class="b-controls" hidden>
-          <button class="b-toggle" type="button" aria-label="Play FurniHub walkthrough" aria-controls="fh-walkthrough"><svg viewBox="0 0 28 28" aria-hidden="true"><path class="b-play" fill="currentColor" d="M8 4 24 14 8 24Z"/><path class="b-pause" stroke="currentColor" stroke-width="4" d="M9 5v18M19 5v18"/></svg></button>
-          <div class="b-time-track"><div class="mk-line" aria-hidden="true"></div><input type="range" min="0" max="194.6" step=".05" value="0" aria-label="Seek through FurniHub walkthrough" aria-controls="fh-walkthrough"></div>
-          <span class="b-clock"><span>0:00</span> / 3:15</span>
-          <button class="b-expand" aria-label="Expand FurniHub walkthrough" title="Expand FurniHub walkthrough"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></button>
+          <button class="b-toggle" type="button" aria-label="Play Traffic OS walkthrough" aria-controls="tc-walkthrough"><svg viewBox="0 0 28 28" aria-hidden="true"><path class="b-play" fill="currentColor" d="M8 4 24 14 8 24Z"/><path class="b-pause" stroke="currentColor" stroke-width="4" d="M9 5v18M19 5v18"/></svg></button>
+          <div class="b-time-track"><div class="mk-line" aria-hidden="true"><i style="left:4.240%"></i><i style="left:18.816%"></i><i style="left:29.417%"></i><i style="left:34.541%"></i><i style="left:39.664%"></i><i style="left:44.965%"></i><i style="left:55.035%"></i><i style="left:65.459%"></i><i style="left:80.654%"></i></div><input type="range" min="0" max="113.2" step=".05" value="0" aria-label="Seek through Traffic OS walkthrough" aria-controls="tc-walkthrough"></div>
+          <span class="b-clock"><span>0:00</span> / 1:53</span>
+          <button class="b-expand" aria-label="Expand Traffic OS walkthrough" title="Expand Traffic OS walkthrough"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></button>
         </figcaption>
-        <p class="sr" id="fh-walkthrough-desc">Anil hires a designer for his furniture shop, reviews a quote, approves a change of timber and checks the final invoice.</p>
-        <p class="b-error" hidden>This browser couldn’t play the film. <a class="b-text" download="FurniHub_Walkthrough.mp4">Save video</a></p>
+        <p class="sr" id="tc-walkthrough-desc">A simulated evening shift in Pune, from a camera fault and a stopped truck to ambulance priority and the next shift.</p>
+        <p class="b-error" hidden>This browser couldn’t play the film. <a class="b-text" download="Traffic_OS_Walkthrough.mp4">Save video</a></p>
       </figure></div>
-      <button hidden class="b-work-slot ns-art fh-art" data-story="fh" aria-controls="fh-case" aria-label="Open the FurniHub case study" aria-haspopup="dialog">
-        <img src="furnihub/cover.jpg" alt="FurniHub’s home screen against a mustard sofa" loading="lazy" width="687" height="714">
-        <span class="fh-tag" aria-hidden="true"><b>Teak → Walnut</b> +₹3,000</span>
+      <button hidden class="b-work-slot ns-art tc-art" data-story="tc" aria-controls="tc-case" aria-label="Open the Traffic OS case study" aria-haspopup="dialog">
+        <img src="traffic-os/cover.jpg" loading="lazy" width="1920" height="1080" alt="Traffic Command OS showing the simulated evening shift in Pune">
+      </button>
+    </article>
+    <article id="securetouch" class="bloom-entry ns st study" data-project="securetouch" aria-labelledby="st-title">
+      <div class="bloom-copy">
+        <p class="b-kicker"><svg aria-hidden="true"><use href="#spark"/></svg> Product design · Campus access</p>
+        <h3 id="st-title">SecureTouch+</h3>
+        <p class="b-question">How do you sign in with both hands full?</p>
+        <p class="b-body">A student taps a card. A visitor brings an invitation. A rider carries a parcel. I designed a kiosk, a student app and a guard desk around those three arrivals.</p>
+        <div class="b-actions"><button class="b-major" data-story="st" aria-haspopup="dialog" aria-controls="st-case">View case study <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></button><a class="b-text" href="https://www.figma.com/proto/eUDGJRScwpFns8e9RlKjpb/SecureTouch?node-id=4-2&amp;starting-point-node-id=4-2&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Try prototype <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+      </div>
+      <div class="b-work-slot st-slot"><figure class="b-movie st-film" aria-label="SecureTouch+ walkthrough" data-label="SecureTouch+ walkthrough">
+        <div class="b-screen">
+          <video id="st-walkthrough" autoplay muted loop playsinline webkit-playsinline preload="metadata" width="1920" height="1080" poster="securetouch/cover.jpg" data-src="securetouch/SecureTouch_Walkthrough.mp4" aria-label="SecureTouch+ walkthrough, silent" aria-describedby="st-walkthrough-desc" controls></video>
+          <div class="b-hit" hidden aria-hidden="true"><span class="b-start" aria-hidden="true"><svg viewBox="0 0 32 32"><path fill="currentColor" d="M9 5 27 16 9 27Z"/></svg></span></div>
+        </div>
+        <figcaption class="b-controls" hidden>
+          <button class="b-toggle" type="button" aria-label="Play SecureTouch+ walkthrough" aria-controls="st-walkthrough"><svg viewBox="0 0 28 28" aria-hidden="true"><path class="b-play" fill="currentColor" d="M8 4 24 14 8 24Z"/><path class="b-pause" stroke="currentColor" stroke-width="4" d="M9 5v18M19 5v18"/></svg></button>
+          <div class="b-time-track"><div class="mk-line" aria-hidden="true"><i style="left:10.600%"></i><i style="left:16.825%"></i><i style="left:23.720%"></i><i style="left:28.921%"></i><i style="left:41.214%"></i><i style="left:53.586%"></i><i style="left:60.009%"></i><i style="left:72.222%"></i><i style="left:80.536%"></i></div><input type="range" min="0" max="105.75" step=".05" value="0" aria-label="Seek through SecureTouch+ walkthrough" aria-controls="st-walkthrough"></div>
+          <span class="b-clock"><span>0:00</span> / 1:46</span>
+          <button class="b-expand" aria-label="Expand SecureTouch+ walkthrough" title="Expand SecureTouch+ walkthrough"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></button>
+        </figcaption>
+        <p class="sr" id="st-walkthrough-desc">A campus kiosk, student phone and guard desk handle card entry, seated visitor check-in, parcel collection and requests for help.</p>
+        <p class="b-error" hidden>This browser couldn’t play the film. <a class="b-text" download="SecureTouch_Walkthrough.mp4">Save video</a></p>
+      </figure></div>
+      <button hidden class="b-work-slot ns-art st-art" data-story="st" aria-controls="st-case" aria-label="Open the SecureTouch+ case study" aria-haspopup="dialog">
+        <img src="securetouch/cover.jpg" loading="lazy" width="1920" height="1080" alt="SecureTouch+ kiosk with an open base and a front reader">
       </button>
     </article>
   </div>
@@ -886,7 +939,7 @@
   <div class="b-bottom"><button class="back">← Back to work</button><button data-go="au-head">Back to cover ↑</button></div>
  </article>
 </dialog>
-<dialog id="au-detail" aria-label="Enlarged AURA screen">
+<dialog id="au-detail" aria-label="Enlarged project image">
   <button class="x" aria-label="Close enlarged screen">×</button>
   <div tabindex="0" role="region" aria-label="Enlarged image"><img alt=""></div>
 </dialog>
@@ -981,6 +1034,292 @@
  </article>
 </dialog>
 
+<dialog class="ns study tc" id="tc-case" aria-labelledby="tc-head">
+ <div class="b-sticky">
+    <div class="shell b-top">
+     <button class="b-return x" aria-label="Back to work"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 12H3m8-8-8 8 8 8"/></svg><span>Work</span></button>
+     <button class="b-word" data-go="tc-head" aria-label="Back to Traffic OS cover">Traffic OS<i>.</i></button><a class="b-pdf" href="traffic-os/Traffic_OS_Case_Study.pdf" download="Traffic_OS_Case_Study.pdf" aria-label="Download the 24-page Traffic OS case study PDF">PDF ↓</a>
+    </div><div class="b-progress" aria-hidden="true"></div>
+   </div>
+ <article class="b-story shell">
+  <div class="bc-cover b-pair">
+   <div class="bc-intro">
+    <div class="b-kicker"><svg aria-hidden="true"><use href="#spark"/></svg> Traffic Command OS · Pune</div>
+    <h2 id="tc-head" tabindex="-1">A clear path for an ambulance<span class="stop">.</span></h2>
+    <p class="b-lead">A truck has stopped on the west approach. An ambulance needs to get through. What can the officer see from the control room, and what needs a second pair of eyes on the street?</p>
+    <div class="b-actions"><button class="b-major" data-go="tc-flows">Explore 9 chapters <span aria-hidden="true">↓</span></button><a class="b-text" href="https://www.figma.com/proto/u3AjSOhMNYYSkEmcyLxKFS/Traffic-Command-OS?node-id=7-3&amp;starting-point-node-id=7-3&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Try prototype <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+   </div>
+   <div id="tc-hero" class="b-case-media">
+    <figure class="tc-sheet"><img width="1920" height="1080" src="traffic-os/cover.jpg" loading="lazy" alt="Traffic Command OS showing the simulated evening shift in Pune"></figure>
+   </div>
+  </div>
+  <div class="b-facts"><div><span>Independent project</span>M.Des · Product Design</div><div><span>Prototype</span>26 connected states</div><div><span>My role</span>Officer interviews, workflow mapping, interface design and prototyping.</div></div>
+  <section class="bc-section">
+   <p class="b-index">01 / Two officer interviews</p>
+   <h3>“No clear view of all 4 arms of any junction at once”</h3>
+   <p class="b-deck">I asked two serving officers how they spotted a queue and what interrupted their shifts. They described switching between cameras, calls and WhatsApp. On average they rated their view of the junction 3 out of 10.</p>
+  </section>
+  <section class="bc-section">
+   <p class="b-index">02 / Sketch to prototype</p>
+   <h3>Which junction comes first?</h3>
+   <p class="b-deck">I narrowed 43 ideas down to four priorities. The first design question was how to move from a citywide alert to the right camera without losing track of the field unit.</p>
+   <div class="study-switch tc-iterations">
+    <div class="study-pick" role="group" aria-label="Traffic OS iterations"><button type="button" aria-controls="tc-iterations-1" aria-pressed="true">Junction sketch</button><button type="button" aria-controls="tc-iterations-2" aria-pressed="false">Wireframe</button><button type="button" aria-controls="tc-iterations-3" aria-pressed="false">First design</button><button type="button" aria-controls="tc-iterations-4" aria-pressed="false">Revision</button></div>
+    <div class="study-views" aria-live="polite">
+     <div id="tc-iterations-1" class="study-view">
+      <div class="study-visual"><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Early sketch of a junction with four camera views" data-wide><img src="traffic-os/sketch.png" width="1250" height="704" alt="Early sketch of a junction with four camera views" loading="lazy" decoding="async"></button></div>
+      <h4>Four approaches in one glance.</h4>
+      <p>The cameras take the largest part of this first sketch. The right side stays free for the officer’s next decision.</p>
+     </div>
+     <div id="tc-iterations-2" class="study-view" hidden>
+      <div class="study-visual"><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Low-fidelity network and junction layouts" data-wide><img src="traffic-os/wireframe.png" width="1250" height="704" alt="Low-fidelity network and junction layouts" loading="lazy" decoding="async"></button></div>
+      <h4>A city view and a junction view.</h4>
+      <p>I kept the area to inspect on the left and the decisions on the right, whether an officer was looking at the whole network or a single crossing.</p>
+     </div>
+     <div id="tc-iterations-3" class="study-view" hidden>
+      <div class="study-visual"><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Original dashboard with a dense grid of coloured incident points" data-wide><img src="traffic-os/original.png" width="1250" height="704" alt="Original dashboard with a dense grid of coloured incident points" loading="lazy" decoding="async"></button></div>
+      <h4>Too many dots.</h4>
+      <p>The colours gave a sense of congestion across the city. Inside a dense cluster, it was hard to tell which street needed attention.</p>
+     </div>
+     <div id="tc-iterations-4" class="study-view" hidden>
+      <div class="study-visual"><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Revised Pune map with named incidents and a ranked list of junctions" data-wide><img src="traffic-os/overview.png" width="1440" height="900" alt="Revised Pune map with named incidents and a ranked list of junctions" loading="lazy" decoding="async"></button></div>
+      <h4>Start with a place and a reason.</h4>
+      <p>The revised map names the incident at Swargate. The list beside it tells the officer why that junction comes first.</p>
+      <div class="b-actions"><a class="b-text" href="https://www.figma.com/proto/u3AjSOhMNYYSkEmcyLxKFS/Traffic-Command-OS?node-id=7-3&amp;starting-point-node-id=7-3&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Open overview <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+     </div>
+    </div>
+   </div>
+  </section>
+  <section class="bc-section" id="tc-flows" tabindex="-1">
+   <p class="b-index">03 / Interactive walkthrough</p>
+   <h3>An evening shift in Pune<span class="stop">.</span></h3>
+   <p class="b-deck">Follow the officer from a camera fault to the end of ambulance priority. Pick a moment to inspect the screen, then play that part of the film.</p>
+   <div class="study-switch tc-chapters study-chapters">
+    <div class="study-pick" role="group" aria-label="Traffic OS chapters"><button type="button" aria-controls="tc-chapters-1" aria-pressed="true"><span>0:04</span>Camera</button><button type="button" aria-controls="tc-chapters-2" aria-pressed="false"><span>0:21</span>Forecast</button><button type="button" aria-controls="tc-chapters-3" aria-pressed="false"><span>0:33</span>Four views</button><button type="button" aria-controls="tc-chapters-4" aria-pressed="false"><span>0:39</span>Blind spot</button><button type="button" aria-controls="tc-chapters-5" aria-pressed="false"><span>0:44</span>AI advice</button><button type="button" aria-controls="tc-chapters-6" aria-pressed="false"><span>0:50</span>Field unit</button><button type="button" aria-controls="tc-chapters-7" aria-pressed="false"><span>1:02</span>Priority</button><button type="button" aria-controls="tc-chapters-8" aria-pressed="false"><span>1:14</span>Arrival</button><button type="button" aria-controls="tc-chapters-9" aria-pressed="false"><span>1:31</span>Handover</button></div>
+    <div class="study-views" aria-live="polite">
+     <div id="tc-chapters-1" class="study-view">
+      <div class="study-visual"><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Equipment screen with a missing feed, a working detector and a request for Unit 07" data-wide><img src="traffic-os/camera.png" width="1440" height="900" alt="Equipment screen with a missing feed, a working detector and a request for Unit 07" loading="lazy" decoding="async"></button></div>
+      <h4>The last frame is four minutes old.</h4>
+      <p>At Shivajinagar the camera has gone quiet. I hid the frozen image, kept the time of the last update and paused AI timing advice. Unit 07 gets a request to look in person.</p>
+      <div class="b-actions"><button type="button" class="b-major" data-cover-cue data-cue="4.8" aria-controls="tc-walkthrough">Watch from 0:04 <svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14"><path fill="currentColor" d="M1 1L11 7L1 13Z"/></svg></button><a class="b-text" href="https://www.figma.com/proto/u3AjSOhMNYYSkEmcyLxKFS/Traffic-Command-OS?node-id=9-159&amp;starting-point-node-id=7-3&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Open this screen <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+     </div>
+     <div id="tc-chapters-2" class="study-view" hidden>
+      <div class="study-visual"><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Delay chart with a solid observed line and a dashed forecast" data-wide><img src="traffic-os/forecast.png" width="1440" height="900" alt="Delay chart with a solid observed line and a dashed forecast" loading="lazy" decoding="async"></button></div>
+      <h4>What could happen at Swargate?</h4>
+      <p>The junction leads the list with 4.2 minutes of extra delay. If demand holds and the truck stays put, that could grow to 6.8 minutes. The dashed line and shaded band show where the forecast begins and how much it could vary.</p>
+      <div class="b-actions"><button type="button" class="b-major" data-cover-cue data-cue="21.3" aria-controls="tc-walkthrough">Watch from 0:21 <svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14"><path fill="currentColor" d="M1 1L11 7L1 13Z"/></svg></button><a class="b-text" href="https://www.figma.com/proto/u3AjSOhMNYYSkEmcyLxKFS/Traffic-Command-OS?node-id=7-682&amp;starting-point-node-id=7-3&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Open this screen <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+     </div>
+     <div id="tc-chapters-3" class="study-view" hidden>
+      <div class="study-visual"><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. QuadView with four approaches to Swargate and the longest queue on the west side" data-wide><img src="traffic-os/junction.png" width="1440" height="900" alt="QuadView with four approaches to Swargate and the longest queue on the west side" loading="lazy" decoding="async"></button></div>
+      <h4>Which approach needs a closer look?</h4>
+      <p>One officer wanted to see all four approaches at once. I put the camera feeds side by side and ranked the queues. The west approach stands out.</p>
+      <div class="b-actions"><button type="button" class="b-major" data-cover-cue data-cue="33.3" aria-controls="tc-walkthrough">Watch from 0:33 <svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14"><path fill="currentColor" d="M1 1L11 7L1 13Z"/></svg></button><a class="b-text" href="https://www.figma.com/proto/u3AjSOhMNYYSkEmcyLxKFS/Traffic-Command-OS?node-id=7-161&amp;starting-point-node-id=7-3&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Open this screen <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+     </div>
+     <div id="tc-chapters-4" class="study-view" hidden>
+      <div class="study-visual"><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. A stopped truck and a queue split into visible and estimated lengths" data-wide><img src="traffic-os/west.png" width="1440" height="900" alt="A stopped truck and a queue split into visible and estimated lengths" loading="lazy" decoding="async"></button></div>
+      <h4>Where does the camera’s view end?</h4>
+      <p>The camera shows 190 metres of queue. A detector suggests another 90 metres beyond the frame. I drew the estimate separately so the officer could see how much of that queue was visible.</p>
+      <div class="b-actions"><button type="button" class="b-major" data-cover-cue data-cue="39.1" aria-controls="tc-walkthrough">Watch from 0:39 <svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14"><path fill="currentColor" d="M1 1L11 7L1 13Z"/></svg></button><a class="b-text" href="https://www.figma.com/proto/u3AjSOhMNYYSkEmcyLxKFS/Traffic-Command-OS?node-id=7-486&amp;starting-point-node-id=7-3&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Open this screen <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+     </div>
+     <div id="tc-chapters-5" class="study-view" hidden>
+      <div class="study-visual"><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. CoPilot evidence and suggested field check for the stationary truck" data-wide><img src="traffic-os/copilot.png" width="1440" height="900" alt="CoPilot evidence and suggested field check for the stationary truck" loading="lazy" decoding="async"></button></div>
+      <h4>Why has the truck stopped?</h4>
+      <p>The camera can show how long the truck has been there. It can’t tell whether the driver needs help. CoPilot suggests a field check and leaves the decision with the officer.</p>
+      <div class="b-actions"><button type="button" class="b-major" data-cover-cue data-cue="44.9" aria-controls="tc-walkthrough">Watch from 0:44 <svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14"><path fill="currentColor" d="M1 1L11 7L1 13Z"/></svg></button><a class="b-text" href="https://www.figma.com/proto/u3AjSOhMNYYSkEmcyLxKFS/Traffic-Command-OS?node-id=7-780&amp;starting-point-node-id=7-3&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Open this screen <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+     </div>
+     <div id="tc-chapters-6" class="study-view" hidden>
+      <div class="study-visual"><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Marathi and English previews of the request to Unit 12" data-wide><img src="traffic-os/field.png" width="1440" height="900" alt="Marathi and English previews of the request to Unit 12" loading="lazy" decoding="async"></button></div>
+      <h4>What will Unit 12 hear?</h4>
+      <p>The operator can read the message in Marathi and English before sending it. Both versions name the junction, the approach and the question the unit needs to answer.</p>
+      <div class="b-actions"><button type="button" class="b-major" data-cover-cue data-cue="50.9" aria-controls="tc-walkthrough">Watch from 0:50 <svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14"><path fill="currentColor" d="M1 1L11 7L1 13Z"/></svg></button><a class="b-text" href="https://www.figma.com/proto/u3AjSOhMNYYSkEmcyLxKFS/Traffic-Command-OS?node-id=7-872&amp;starting-point-node-id=7-3&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Open this screen <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+     </div>
+     <div id="tc-chapters-7" class="study-view" hidden>
+      <div class="study-visual"><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Ambulance route to Sassoon General Hospital with the outstanding checks" data-wide><img src="traffic-os/priority.png" width="1440" height="900" alt="Ambulance route to Sassoon General Hospital with the outstanding checks" loading="lazy" decoding="async"></button></div>
+      <h4>An ambulance needs a route.</h4>
+      <p>Dispatch confirms the destination. Unit 12 checks that the west approach is clear. The supervisor can authorise priority once the controllers are ready.</p>
+      <div class="b-actions"><button type="button" class="b-major" data-cover-cue data-cue="62.3" aria-controls="tc-walkthrough">Watch from 1:02 <svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14"><path fill="currentColor" d="M1 1L11 7L1 13Z"/></svg></button><a class="b-text" href="https://www.figma.com/proto/u3AjSOhMNYYSkEmcyLxKFS/Traffic-Command-OS?node-id=8-250&amp;starting-point-node-id=7-3&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Open this screen <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+     </div>
+     <div id="tc-chapters-8" class="study-view" hidden>
+      <div class="study-visual"><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Ambulance priority in progress with two junctions clear" data-wide><img src="traffic-os/arrival.png" width="1440" height="900" alt="Ambulance priority in progress with two junctions clear" loading="lazy" decoding="async"></button></div>
+      <h4>Who confirms the ambulance arrived?</h4>
+      <p>Two junctions have cleared. The clock gives an estimate, so the operator waits for dispatch to confirm arrival at Sassoon General Hospital. Each of the three controllers then has to confirm its return to normal timing.</p>
+      <div class="b-actions"><button type="button" class="b-major" data-cover-cue data-cue="74.1" aria-controls="tc-walkthrough">Watch from 1:14 <svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14"><path fill="currentColor" d="M1 1L11 7L1 13Z"/></svg></button><a class="b-text" href="https://www.figma.com/proto/u3AjSOhMNYYSkEmcyLxKFS/Traffic-Command-OS?node-id=8-362&amp;starting-point-node-id=7-3&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Open this screen <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+     </div>
+     <div id="tc-chapters-9" class="study-view" hidden>
+      <div class="study-visual"><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Shift handover with one closed request and two open follow-ups" data-wide><img src="traffic-os/handover.png" width="1440" height="900" alt="Shift handover with one closed request and two open follow-ups" loading="lazy" decoding="async"></button></div>
+      <h4>The truck is still there.</h4>
+      <p>The ambulance has arrived. The truck still needs recovery and the camera still needs inspection. I kept both tasks visible for the next shift, each with an owner and a next step.</p>
+      <div class="b-actions"><button type="button" class="b-major" data-cover-cue data-cue="91.3" aria-controls="tc-walkthrough">Watch from 1:31 <svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14"><path fill="currentColor" d="M1 1L11 7L1 13Z"/></svg></button><a class="b-text" href="https://www.figma.com/proto/u3AjSOhMNYYSkEmcyLxKFS/Traffic-Command-OS?node-id=9-623&amp;starting-point-node-id=7-3&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Open this screen <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+     </div>
+    </div>
+   </div>
+  </section>
+  <section class="bc-section">
+   <p class="b-index">04 / An alternative decision</p>
+   <h3>What if an officer is already there?</h3>
+   <p class="b-deck">Sending another unit could duplicate the work. The operator can decline the suggestion and record the reason. A colleague taking over the shift can see why nobody else was sent.</p>
+   <div class="study-row"><figure><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Operator declining a duplicate field check" data-wide><img src="traffic-os/decline.png" width="1440" height="900" alt="Operator declining a duplicate field check" loading="lazy" decoding="async"></button><figcaption class="b-small">01 / Decline the check</figcaption></figure><figure><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Recorded reason for declining the proposed dispatch" data-wide><img src="traffic-os/decision.png" width="1440" height="900" alt="Recorded reason for declining the proposed dispatch" loading="lazy" decoding="async"></button><figcaption class="b-small">02 / Save the reason</figcaption></figure></div><div class="b-actions"><a class="b-text" href="https://www.figma.com/proto/u3AjSOhMNYYSkEmcyLxKFS/Traffic-Command-OS?node-id=7-1055&amp;starting-point-node-id=7-3&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Try this path <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+  </section>
+  <section class="bc-section">
+   <p class="b-index">05 / Reflection</p>
+   <h3>One request closed. Two jobs left<span class="stop">.</span></h3>
+   <p class="b-deck">I would test the handover in a simulator by asking the next officer what still needs attention. Could they spot both open jobs after the ambulance arrives? The traffic, camera footage and timings in this prototype are simulated.</p>
+   <div class="b-actions"><a class="b-text" href="https://www.figma.com/design/u3AjSOhMNYYSkEmcyLxKFS/Traffic-Command-OS?node-id=14-177" target="_blank" rel="noopener noreferrer">Explore the design system <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+  </section>
+  <div class="study-download b-actions"><a class="b-major" href="traffic-os/Traffic_OS_Case_Study.pdf" download>Full case study · 24 pages <span aria-hidden="true">↓</span></a><a class="b-text" href="https://www.figma.com/proto/u3AjSOhMNYYSkEmcyLxKFS/Traffic-Command-OS?node-id=7-3&amp;starting-point-node-id=7-3&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Start the shift <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+  <div class="b-bottom"><button class="back">← Back to work</button><button data-go="tc-head">Back to cover ↑</button></div>
+ </article>
+</dialog>
+
+<dialog class="ns study st" id="st-case" aria-labelledby="st-head">
+ <div class="b-sticky">
+    <div class="shell b-top">
+     <button class="b-return x" aria-label="Back to work"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 12H3m8-8-8 8 8 8"/></svg><span>Work</span></button>
+     <button class="b-word" data-go="st-head" aria-label="Back to SecureTouch+ cover">SecureTouch+</button><a class="b-pdf" href="securetouch/SecureTouch_Case_Study.pdf" download="SecureTouch_Case_Study.pdf" aria-label="Download the 38-page SecureTouch+ case study PDF">PDF ↓</a>
+    </div><div class="b-progress" aria-hidden="true"></div>
+   </div>
+ <article class="b-story shell">
+  <div class="bc-cover b-pair">
+   <div class="bc-intro">
+    <div class="b-kicker"><svg aria-hidden="true"><use href="#spark"/></svg> SecureTouch+ · Indian campuses</div>
+    <h2 id="st-head" tabindex="-1">One gate, three arrivals<span class="stop">.</span></h2>
+    <p class="b-lead">The guard has a queue, a register and a phone that keeps ringing. What can people do before they reach the gate, and when do they need a person there?</p>
+    <div class="b-actions"><button class="b-major" data-go="st-flows">Explore 9 chapters <span aria-hidden="true">↓</span></button><a class="b-text" href="https://www.figma.com/proto/eUDGJRScwpFns8e9RlKjpb/SecureTouch?node-id=4-2&amp;starting-point-node-id=4-2&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Try prototype <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+   </div>
+   <div id="st-hero" class="b-case-media">
+    <figure class="st-sheet"><img width="1920" height="1080" src="securetouch/cover.jpg" loading="lazy" alt="SecureTouch+ kiosk with an open base and a front reader"></figure>
+   </div>
+  </div>
+  <div class="b-facts"><div><span>Independent project</span>M.Des · 2025 study revisited</div><div><span>Prototype</span>95 screens · 9 entry points</div><div><span>My role</span>Interviews, service flows, kiosk form studies and interaction design.</div></div>
+  <section class="bc-section">
+   <p class="b-index">01 / Discovery</p>
+   <h3>Three people in the same queue<span class="stop">.</span></h3>
+   <p class="b-deck">My 2025 study included 12 interviews across three roles. Priya needs to get to class. Irfan has a parcel in his hands and no answer from the recipient. Rajesh has to keep the queue moving while he checks the register.</p>
+   <div class="study-row"><figure><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Student tapping a card at the gate" data-wide><img src="securetouch/student.png" width="1800" height="1440" alt="Student tapping a card at the gate" loading="lazy" decoding="async"></button><figcaption class="b-small">Priya / Student</figcaption></figure><figure><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Rider showing a phone while holding a parcel" data-wide><img src="securetouch/rider.png" width="1800" height="1440" alt="Rider showing a phone while holding a parcel" loading="lazy" decoding="async"></button><figcaption class="b-small">Irfan / Delivery rider</figcaption></figure><figure><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Guard dashboard showing open checks, waiting locations and equipment status" data-wide><img src="securetouch/desk.png" width="1440" height="940" alt="Guard dashboard showing open checks, waiting locations and equipment status" loading="lazy" decoding="async"></button><figcaption class="b-small">Rajesh / Gate desk</figcaption></figure></div><p class="b-small study-note">The three characters summarise the original interviews. The visitor journey is a separate design hypothesis.</p>
+  </section>
+  <section class="bc-section">
+   <p class="b-index">02 / Form studies</p>
+   <h3>The screen height was only half the problem<span class="stop">.</span></h3>
+   <p class="b-deck">Lowering the display still left a cabinet between the visitor and the reader. I tried three ways to support the screen while leaving space for a bag or a wheelchair.</p>
+   <div class="study-switch st-forms">
+    <div class="study-pick" role="group" aria-label="SecureTouch+ forms"><button type="button" aria-controls="st-forms-1" aria-pressed="true">01 / Column</button><button type="button" aria-controls="st-forms-2" aria-pressed="false">02 / Cabinet</button><button type="button" aria-controls="st-forms-3" aria-pressed="false">03 / Open base</button></div>
+    <div class="study-views" aria-live="polite">
+     <div id="st-forms-1" class="study-view">
+      <div class="study-visual"><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. First concept with an upright column" data-wide><img src="securetouch/column.png" width="1800" height="1440" alt="First concept with an upright column" loading="lazy" decoding="async"></button></div>
+      <h4>A narrow footprint.</h4>
+      <p>The upright column keeps the lane clear, but the solid base forces a seated visitor to reach forward.</p>
+     </div>
+     <div id="st-forms-2" class="study-view" hidden>
+      <div class="study-visual"><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Second concept with a shelf and a low cabinet" data-wide><img src="securetouch/cabinet.png" width="1800" height="1440" alt="Second concept with a shelf and a low cabinet" loading="lazy" decoding="async"></button></div>
+      <h4>A place to put a parcel.</h4>
+      <p>The shelf gives a rider somewhere to steady a bag. The reader is further away and the cabinet still gets in the way of a wheelchair.</p>
+     </div>
+     <div id="st-forms-3" class="study-view" hidden>
+      <div class="study-visual"><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Final concept with support at the sides and clear space below the console" data-wide><img src="securetouch/open-base.png" width="1800" height="1440" alt="Final concept with support at the sides and clear space below the console" loading="lazy" decoding="async"></button></div>
+      <h4>Move the supports to the sides.</h4>
+      <p>I brought the reader and slip outlet to the front edge. The open middle gives a seated visitor space to approach.</p>
+     </div>
+    </div>
+   </div>
+  </section>
+  <section class="bc-section">
+   <p class="b-index">03 / The kiosk</p>
+   <h3>Room to move closer<span class="stop">.</span></h3>
+   <p class="b-deck">The third design opens up the space under the deck. View the kiosk from the side to see how the screen sits above the controls.</p>
+   <div class="study-model">
+    <figure>
+     <div class="kiosk-stage">
+      <img src="securetouch/kiosk.png" loading="lazy" width="1800" height="1440" alt="Open-base SecureTouch+ kiosk in jade and white">
+      <canvas hidden tabindex="0" role="img" aria-label="SecureTouch+ 3D kiosk. Drag or use arrow keys to rotate. Press Home to reset." aria-describedby="kiosk-help"></canvas>
+     </div>
+     <figcaption class="kiosk-toolbar" hidden>
+      <span id="kiosk-help" class="b-small">Drag to rotate or use the arrow keys.</span>
+      <div role="group" aria-label="Kiosk viewing angle"><button data-view="front">Front</button><button data-view="side">Side</button><button data-view="reset">Reset ↺</button></div>
+     </figcaption>
+    </figure>
+    <div class="kiosk-details">
+     <h4>Within reach?</h4>
+     <p>The screen tilts back 15 degrees. I kept the reader in the centre and brought the physical controls down to the front edge. The upper part of the screen may still be hard to reach.</p>
+     <dl><div><dt>Floor opening</dt><dd>928 mm</dd></div><div><dt>Clear height under deck</dt><dd>711 mm</dd></div><div><dt>Display</dt><dd>480 × 300 mm</dd></div></dl>
+     <a class="b-text" href="securetouch/SecureTouch_Kiosk.glb" download>Download 3D model · GLB ↓</a>
+    </div>
+   </div><div class="study-row"><figure><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Front edge with tactile buttons, a central reader and a slip outlet" data-wide><img src="securetouch/controls.png" width="1800" height="1440" alt="Front edge with tactile buttons, a central reader and a slip outlet" loading="lazy" decoding="async"></button><figcaption class="b-small">Control strip / Card, paper or phone</figcaption></figure><figure><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. A seated visitor reaches the check-in screen with footrests under the deck" data-wide><img src="securetouch/visitor.png" width="1800" height="1440" alt="A seated visitor reaches the check-in screen with footrests under the deck" loading="lazy" decoding="async"></button><figcaption class="b-small">Seated approach / Simulated reach</figcaption></figure></div>
+  </section>
+  <section class="bc-section" id="st-flows" tabindex="-1">
+   <p class="b-index">04 / Interactive walkthrough</p>
+   <h3>From the phone to the gate<span class="stop">.</span></h3>
+   <p class="b-deck">Choose a moment to see how the student app, kiosk and guard desk work together. Enlarge a screen or jump to its scene in the walkthrough.</p>
+   <div class="study-switch st-chapters study-chapters">
+    <div class="study-pick" role="group" aria-label="SecureTouch+ chapters"><button type="button" aria-controls="st-chapters-1" aria-pressed="true"><span>0:11</span>Student</button><button type="button" aria-controls="st-chapters-2" aria-pressed="false"><span>0:17</span>Digital ID</button><button type="button" aria-controls="st-chapters-3" aria-pressed="false"><span>0:25</span>Invite</button><button type="button" aria-controls="st-chapters-4" aria-pressed="false"><span>0:30</span>Visitor</button><button type="button" aria-controls="st-chapters-5" aria-pressed="false"><span>0:43</span>Assistance</button><button type="button" aria-controls="st-chapters-6" aria-pressed="false"><span>0:56</span>Delivery</button><button type="button" aria-controls="st-chapters-7" aria-pressed="false"><span>1:03</span>Label</button><button type="button" aria-controls="st-chapters-8" aria-pressed="false"><span>1:16</span>Gate desk</button><button type="button" aria-controls="st-chapters-9" aria-pressed="false"><span>1:25</span>Campus life</button></div>
+    <div class="study-views" aria-live="polite">
+     <div id="st-chapters-1" class="study-view">
+      <div class="study-visual"><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Student carrying a backpack and tapping a card at the gate" data-wide><img src="securetouch/student.png" width="1800" height="1440" alt="Student carrying a backpack and tapping a card at the gate" loading="lazy" decoding="async"></button></div>
+      <h4>A card tap on the way to class.</h4>
+      <p>Priya is carrying studio supplies. A tap on the centre reader checks her campus card. The kiosk shows which way to go, and the gate records her visit.</p>
+      <div class="b-actions"><button type="button" class="b-major" data-cover-cue data-cue="11.209" aria-controls="st-walkthrough">Watch from 0:11 <svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14"><path fill="currentColor" d="M1 1L11 7L1 13Z"/></svg></button><a class="b-text" href="https://www.figma.com/proto/eUDGJRScwpFns8e9RlKjpb/SecureTouch?node-id=4-2&amp;starting-point-node-id=4-2&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Try the kiosk <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+     </div>
+     <div id="st-chapters-2" class="study-view" hidden>
+      <div class="study-visual study-phones"><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Student home with digital ID and arrival options"><img src="securetouch/home.png" width="515" height="1115" alt="Student home with digital ID and arrival options" loading="lazy" decoding="async"></button><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Campus QR code on the student’s digital ID"><img src="securetouch/id.png" width="515" height="1115" alt="Campus QR code on the student’s digital ID" loading="lazy" decoding="async"></button><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Student activity history"><img src="securetouch/history.png" width="515" height="1115" alt="Student activity history" loading="lazy" decoding="async"></button></div>
+      <h4>The same check from a phone.</h4>
+      <p>If Priya forgets her card, she can show her digital ID instead. The app lets her check her gate activity. Class attendance stays separate.</p>
+      <div class="b-actions"><button type="button" class="b-major" data-cover-cue data-cue="17.792" aria-controls="st-walkthrough">Watch from 0:17 <svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14"><path fill="currentColor" d="M1 1L11 7L1 13Z"/></svg></button><a class="b-text" href="https://www.figma.com/proto/eUDGJRScwpFns8e9RlKjpb/SecureTouch?node-id=6-78&amp;starting-point-node-id=6-2&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Show digital ID <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+     </div>
+     <div id="st-chapters-3" class="study-view" hidden>
+      <div class="study-visual study-phones"><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Guest invitation form with a visit window"><img src="securetouch/invite.png" width="515" height="1115" alt="Guest invitation form with a visit window" loading="lazy" decoding="async"></button><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. One-use visitor pass on a phone"><img src="securetouch/guest-pass.png" width="515" height="1115" alt="One-use visitor pass on a phone" loading="lazy" decoding="async"></button><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. A walk-in request waiting for the student’s decision"><img src="securetouch/walk-in.png" width="515" height="1115" alt="A walk-in request waiting for the student’s decision" loading="lazy" decoding="async"></button></div>
+      <h4>A guest is on the way.</h4>
+      <p>Priya sets a visit window and shares a one-use invitation. A walk-in can also request approval at the gate. A guard checks the visitor’s identity in either case.</p>
+      <div class="b-actions"><button type="button" class="b-major" data-cover-cue data-cue="25.084" aria-controls="st-walkthrough">Watch from 0:25 <svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14"><path fill="currentColor" d="M1 1L11 7L1 13Z"/></svg></button><a class="b-text" href="https://www.figma.com/proto/eUDGJRScwpFns8e9RlKjpb/SecureTouch?node-id=6-308&amp;starting-point-node-id=6-2&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Create an invite <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+     </div>
+     <div id="st-chapters-4" class="study-view" hidden>
+      <div class="study-visual"><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. A seated visitor reaches the check-in screen with footrests under the deck" data-wide><img src="securetouch/visitor.png" width="1800" height="1440" alt="A seated visitor reaches the check-in screen with footrests under the deck" loading="lazy" decoding="async"></button></div>
+      <h4>Check in from a wheelchair.</h4>
+      <p>The open base lets a guest bring the footrests under the deck. A printed invitation works too. The kiosk explains what it records and prints a slip to take to desk A for the ID check.</p>
+      <div class="b-actions"><button type="button" class="b-major" data-cover-cue data-cue="30.584" aria-controls="st-walkthrough">Watch from 0:30 <svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14"><path fill="currentColor" d="M1 1L11 7L1 13Z"/></svg></button><a class="b-text" href="https://www.figma.com/proto/eUDGJRScwpFns8e9RlKjpb/SecureTouch?node-id=4-513&amp;starting-point-node-id=4-2&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Review check-in <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+     </div>
+     <div id="st-chapters-5" class="study-view" hidden>
+      <div class="study-visual"><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Kiosk assistance menu with large buttons, an audio guide and a staff option" data-wide><img src="securetouch/assistance.png" width="1320" height="825" alt="Kiosk assistance menu with large buttons, an audio guide and a staff option" loading="lazy" decoding="async"></button></div>
+      <h4>Ask for help without speaking.</h4>
+      <p>The help screen offers large buttons, audio guidance and a written request. A visitor can read the guard’s reply on the screen and wait for help at the kiosk.</p>
+      <div class="b-actions"><button type="button" class="b-major" data-cover-cue data-cue="43.584" aria-controls="st-walkthrough">Watch from 0:43 <svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14"><path fill="currentColor" d="M1 1L11 7L1 13Z"/></svg></button><a class="b-text" href="https://www.figma.com/proto/eUDGJRScwpFns8e9RlKjpb/SecureTouch?node-id=4-811&amp;starting-point-node-id=4-2&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Explore assistance <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+     </div>
+     <div id="st-chapters-6" class="study-view" hidden>
+      <div class="study-visual"><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Delivery rider holding a parcel and showing a phone at the kiosk" data-wide><img src="securetouch/rider.png" width="1800" height="1440" alt="Delivery rider holding a parcel and showing a phone at the kiosk" loading="lazy" decoding="async"></button></div>
+      <h4>A parcel in one arm.</h4>
+      <p>Irfan can present a one-use pass with his free hand. The kiosk directs him to counter B. He can keep the delivery OTP private and leave the register to staff.</p>
+      <div class="b-actions"><button type="button" class="b-major" data-cover-cue data-cue="56.667" aria-controls="st-walkthrough">Watch from 0:56 <svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14"><path fill="currentColor" d="M1 1L11 7L1 13Z"/></svg></button><a class="b-text" href="https://www.figma.com/proto/eUDGJRScwpFns8e9RlKjpb/SecureTouch?node-id=4-319&amp;starting-point-node-id=4-2&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Try a rider pass <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+     </div>
+     <div id="st-chapters-7" class="study-view" hidden>
+      <div class="study-visual"><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. A matched order with a separate option to show a campus pass" data-wide><img src="securetouch/label.png" width="1200" height="750" alt="A matched order with a separate option to show a campus pass" loading="lazy" decoding="async"></button></div>
+      <h4>What does a parcel label prove?</h4>
+      <p>A matching reference helps staff find an expected order. It cannot identify the rider or grant entry. When a pass is missing or unreadable, the rider can go straight to the public counter.</p>
+      <div class="b-actions"><button type="button" class="b-major" data-cover-cue data-cue="63.459" aria-controls="st-walkthrough">Watch from 1:03 <svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14"><path fill="currentColor" d="M1 1L11 7L1 13Z"/></svg></button><a class="b-text" href="https://www.figma.com/proto/eUDGJRScwpFns8e9RlKjpb/SecureTouch?node-id=4-126&amp;starting-point-node-id=4-2&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Check a match <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+     </div>
+     <div id="st-chapters-8" class="study-view" hidden>
+      <div class="study-visual"><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Guard dashboard showing open checks, waiting locations and equipment status" data-wide><img src="securetouch/desk.png" width="1440" height="940" alt="Guard dashboard showing open checks, waiting locations and equipment status" loading="lazy" decoding="async"></button></div>
+      <h4>Which visitor needs Rajesh’s attention?</h4>
+      <p>The guard’s queue shows the reason for each request and where the person is waiting. Rajesh checks the recipient and records the handoff without typing the label again.</p>
+      <div class="b-actions"><button type="button" class="b-major" data-cover-cue data-cue="76.375" aria-controls="st-walkthrough">Watch from 1:16 <svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14"><path fill="currentColor" d="M1 1L11 7L1 13Z"/></svg></button><a class="b-text" href="https://www.figma.com/proto/eUDGJRScwpFns8e9RlKjpb/SecureTouch?node-id=7-2&amp;starting-point-node-id=7-2&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Open the gate desk <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+     </div>
+     <div id="st-chapters-9" class="study-view" hidden>
+      <div class="study-visual study-phones"><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Campus community board"><img src="securetouch/campus.png" width="515" height="1115" alt="Campus community board" loading="lazy" decoding="async"></button><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Open studio evening details and RSVP"><img src="securetouch/event.png" width="515" height="1115" alt="Open studio evening details and RSVP" loading="lazy" decoding="async"></button><button type="button" class="study-zoom" aria-haspopup="dialog" aria-label="Enlarge image. Reserved seat for the studio event"><img src="securetouch/reserved.png" width="515" height="1115" alt="Reserved seat for the studio event" loading="lazy" decoding="async"></button></div>
+      <h4>A studio evening after class.</h4>
+      <p>Students can reserve a seat without sharing their gate history. A separate lost and found board leaves the ownership check to the campus desk, where the student can describe a private detail.</p>
+      <div class="b-actions"><button type="button" class="b-major" data-cover-cue data-cue="85.167" aria-controls="st-walkthrough">Watch from 1:25 <svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14"><path fill="currentColor" d="M1 1L11 7L1 13Z"/></svg></button><a class="b-text" href="https://www.figma.com/proto/eUDGJRScwpFns8e9RlKjpb/SecureTouch?node-id=6-607&amp;starting-point-node-id=6-2&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Explore campus life <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+     </div>
+    </div>
+   </div>
+  </section>
+  <section class="bc-section">
+   <p class="b-index">05 / The next test</p>
+   <h3>What happens at a crowded gate?</h3>
+   <p class="b-deck">I’d build a full-size mock-up with a working reader and printer. Can someone reach every control from a wheelchair? Can a rider scan a pass with one hand? I’d compare the time and help each task takes against the paper register, at peak and quiet hours.</p>
+   <p class="b-small study-note">The 3D model is a form study. The prototype simulates the checks and approvals. Physical trials are still ahead.</p><div class="b-actions"><a class="b-text" href="https://www.figma.com/proto/eUDGJRScwpFns8e9RlKjpb/SecureTouch?node-id=6-2&amp;starting-point-node-id=6-2&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Student app <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a><a class="b-text" href="https://www.figma.com/proto/eUDGJRScwpFns8e9RlKjpb/SecureTouch?node-id=7-2&amp;starting-point-node-id=7-2&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Guard desk <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a><a class="b-text" href="https://www.figma.com/design/eUDGJRScwpFns8e9RlKjpb/SecureTouch?node-id=11-2" target="_blank" rel="noopener noreferrer">Design system <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+  </section>
+  <div class="study-download b-actions"><a class="b-major" href="securetouch/SecureTouch_Case_Study.pdf" download>Full case study · 38 pages <span aria-hidden="true">↓</span></a><a class="b-text" href="https://www.figma.com/proto/eUDGJRScwpFns8e9RlKjpb/SecureTouch?node-id=4-2&amp;starting-point-node-id=4-2&amp;scaling=scale-down" target="_blank" rel="noopener noreferrer">Try the kiosk <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 14L14 2M3 2H14V13"/></svg></a></div>
+  <div class="b-bottom"><button class="back">← Back to work</button><button data-go="st-head">Back to cover ↑</button></div>
+ </article>
+</dialog>
+
 <dialog id="resume" aria-labelledby="cv-title">
   <div class="panel-inner">
     <div class="panel-top"><span>Résumé</span><a class="pill cv-download" href="resume/Naveen_Kumar_Paswan_CV.pdf" download="Naveen_Kumar_Paswan_CV.pdf" aria-label="Download CV (PDF)">Download CV <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a><button class="x" aria-label="Close résumé"><svg aria-hidden="true"><use href="#close"/></svg></button></div>
@@ -1034,7 +1373,8 @@
     </article>
   </div>
 </dialog>
-<script src="portfolio.js?v=aura11"></script>
+<script src="portfolio.js?v=6projects"></script>
+<script src="studies.js?v=1"></script>
 <!--
 Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
 

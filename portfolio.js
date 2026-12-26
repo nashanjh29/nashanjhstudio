@@ -369,11 +369,11 @@ $('.copy').addEventListener('click',async()=>{
 });
 /* Bloom. All video and drawing state stays inside the current portfolio. */
 (()=>{
- const entry=$('[data-project="bloom"]'),player=$('.b-movie'),film=$('#b-film');
- const toggleFilm=$('.b-toggle'),hit=$('.b-hit'),expand=$('.b-expand'),track=$('.b-time-track'),seek=$('input',track);
+ const entry=$('[data-project="bloom"]'),player=$('.b-movie',entry),film=$('#b-film');
+ const toggleFilm=$('.b-toggle',player),hit=$('.b-hit',player),expand=$('.b-expand',player),track=$('.b-time-track',player),seek=$('input',track);
  const reader=$('#bloom-case'),zoom=$('#b-zoom'),pan=$('.b-pan'),full=$('img',pan);
- const homeSlot=$('.b-work-slot'),caseSlot=$('.b-case-slot');
- const still=$('.b-case-media>.b-board');
+ const homeSlot=$('.b-work-slot',entry),caseSlot=$('.b-case-slot',reader);
+ const still=$('.b-case-media>.b-board',reader);
  still.append(document.createTextNode('Enlarge cover image ↗'));
  let stopped=false,wanted=false,blocked=false,attempting=false;
  const clockText=n=>'0:'+String(Math.floor(n)).padStart(2,'0');
@@ -382,7 +382,7 @@ $('.copy').addEventListener('click',async()=>{
   track.style.setProperty('--progress',(100*t/32)+'%');
   seek.value=String(t);
   seek.setAttribute('aria-valuetext',clockText(t)+' of 0:32');
-  $('.b-clock span').textContent=clockText(t);
+  $('.b-clock span',player).textContent=clockText(t);
  }
  function filmState(){
   const playing=!film.paused&&!film.ended;
@@ -409,9 +409,9 @@ $('.copy').addEventListener('click',async()=>{
   });
  }
  function failMedia(){
-  const problem=$('.b-error');problem.hidden=false;
+  const problem=$('.b-error',player);problem.hidden=false;
   $('a',problem).href=film.src;
-  hit.hidden=true;$('.b-controls').hidden=true;
+  hit.hidden=true;$('.b-controls',player).hidden=true;
   film.poster=film.getAttribute('poster');film.controls=true;
  }
  function sync(){
@@ -427,7 +427,7 @@ $('.copy').addEventListener('click',async()=>{
   sync();
  }
  film.controls=false;film.defaultMuted=true;film.muted=true;film.playsInline=true;film.loop=true;
- hit.hidden=false;$('.b-controls').hidden=false;
+ hit.hidden=false;$('.b-controls',player).hidden=false;
  for(const button of [toggleFilm,hit])button.addEventListener('click',tap);
  seek.addEventListener('input',()=>{film.currentTime=Number(seek.value);filmProgress()});
  film.addEventListener('timeupdate',filmProgress);
@@ -503,7 +503,7 @@ $('.copy').addEventListener('click',async()=>{
    show(reader);placeFilm(caseSlot);$('#bc-title').focus({preventScroll:true});mark();
  });
  reader.addEventListener('close',()=>{if(reader.open)return;placeFilm(homeSlot);$('#b-read').focus({preventScroll:true})});
- $('#b-save').addEventListener('click',()=>$('.b-pdf').click());
+ $('#b-save').addEventListener('click',()=>$('.b-pdf',reader).click());
  $$('[data-jump]',reader).forEach(b=>b.addEventListener('click',()=>{
   const top=b.dataset.jump==='bc-top';
   const target=top?$('#bc-title'):$('#'+b.dataset.jump);
@@ -636,7 +636,7 @@ function setupFilm(box,reader,isCover){
    const big=document.fullscreenElement===box||box.classList.contains('theatre');
    expand.title=(big?'Exit expanded ':'Expand ')+name;
    expand.setAttribute('aria-label',expand.title);
-   document.body.classList.toggle('mk-full',!!$('.mk-film.theatre,.fh-film.theatre,.au-film.theatre'));
+   document.body.classList.toggle('mk-full',!!$('.mk-film.theatre,.fh-film.theatre,.au-film.theatre,.tc-film.theatre,.st-film.theatre'));
   }
   function theatre(){
    box.classList.toggle('theatre');
@@ -728,11 +728,11 @@ function setupFilm(box,reader,isCover){
  ['click','keydown'].forEach(evt=>document.addEventListener(evt,e=>movies.forEach(m=>m.retry(e)),true));
 })();
 
-/* AURA and FurniHub share the gallery-to-reader playback behavior. */
+/* Keep a single player per project when moving from the gallery into a case study. */
 (()=>{
  const au=$('#au-case'), fh=$('#fh-case');
  const visibleMotion=()=>motionOff()?'instant':'smooth';
- for(const id of ['au','fh']){
+ for(const id of ['au','fh','tc','st']){
   const dialog=$('#'+id+'-case'), title=$('#'+id+'-head'), meter=$('.b-progress',dialog);
   const slot=$('.'+id+'-slot'), hero=$('#'+id+'-hero'), sheet=$('.'+id+'-sheet');
   const film=setupFilm($('.'+id+'-film'),dialog,true);
@@ -815,11 +815,11 @@ function setupFilm(box,reader,isCover){
   $$('[data-board]',au).forEach(board=>board.hidden=board.dataset.board!==btn.dataset.system);
  });
  const detail=$('#au-detail'), full=$('img',detail), pane=$('[role="region"]',detail);
- $$('.au-zoom',au).forEach(btn=>btn.addEventListener('click',()=>{
+ $$('#au-case .au-zoom, .study-zoom').forEach(btn=>btn.addEventListener('click',()=>{
   const image=$('img',btn);
   full.src=image.src;
   full.alt=image.alt;
-  detail.classList.toggle('wide',btn.hasAttribute('data-board'));
+  detail.classList.toggle('wide',btn.hasAttribute('data-board')||btn.hasAttribute('data-wide'));
   detail.showModal();
   pane.scrollLeft=pane.scrollTop=0;
   $('.x',detail).focus({preventScroll:true});
